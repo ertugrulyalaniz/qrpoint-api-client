@@ -2,16 +2,9 @@
 /* istanbul ignore file */
 /* tslint:disable */
 /* eslint-disable */
-import type { ActivityCreationModeDto } from './ActivityCreationModeDto';
-import type { ActivityExecutionModeDto } from './ActivityExecutionModeDto';
-import type { ActivityKindDto } from './ActivityKindDto';
-import type { ActivityOccurrenceTypeDto } from './ActivityOccurrenceTypeDto';
-import type { ActivityStatusDto } from './ActivityStatusDto';
-import type { ActivityTriggerTypeDto } from './ActivityTriggerTypeDto';
-import type { ActivityTypeDto } from './ActivityTypeDto';
 import type { AddressTypeDto } from './AddressTypeDto';
 import type { AgreementTypeDto } from './AgreementTypeDto';
-import type { AssetActivityTypeDto } from './AssetActivityTypeDto';
+import type { AssetIssueTypeDto } from './AssetIssueTypeDto';
 import type { AssetStatusDto } from './AssetStatusDto';
 import type { AssetTypeDto } from './AssetTypeDto';
 import type { AttachmentTypeDto } from './AttachmentTypeDto';
@@ -23,23 +16,30 @@ import type { CountryDto } from './CountryDto';
 import type { DeviceTypeDto } from './DeviceTypeDto';
 import type { DistrictDto } from './DistrictDto';
 import type { IntervalUnitDto } from './IntervalUnitDto';
+import type { IssueCreationModeDto } from './IssueCreationModeDto';
+import type { IssueExecutionModeDto } from './IssueExecutionModeDto';
+import type { IssueKindDto } from './IssueKindDto';
+import type { IssueOccurrenceTypeDto } from './IssueOccurrenceTypeDto';
+import type { IssueStatusDto } from './IssueStatusDto';
+import type { IssueTriggerTypeDto } from './IssueTriggerTypeDto';
+import type { IssueTypeDto } from './IssueTypeDto';
 import type { LocationTypeDto } from './LocationTypeDto';
 import type { PeriodDto } from './PeriodDto';
 import type { PointStatusDto } from './PointStatusDto';
 export type LookupDataDto = {
-    activityCreationModes: Array<ActivityCreationModeDto>;
-    activityExecutionModes: Array<ActivityExecutionModeDto>;
-    activityKinds: Array<ActivityKindDto>;
-    activityOccurrenceTypes: Array<ActivityOccurrenceTypeDto>;
-    activityStatus: Array<ActivityStatusDto>;
-    activityTriggerTypes: Array<ActivityTriggerTypeDto>;
-    activityTypes: Array<ActivityTypeDto>;
+    issueCreationModes: Array<IssueCreationModeDto>;
+    issueExecutionModes: Array<IssueExecutionModeDto>;
+    issueKinds: Array<IssueKindDto>;
+    issueOccurrenceTypes: Array<IssueOccurrenceTypeDto>;
+    issueStatus: Array<IssueStatusDto>;
+    issueTriggerTypes: Array<IssueTriggerTypeDto>;
+    issueTypes: Array<IssueTypeDto>;
     countries: Array<CountryDto>;
     cities: Array<CityDto>;
     districts: Array<DistrictDto>;
     addressTypes: Array<AddressTypeDto>;
     agreementTypes: Array<AgreementTypeDto>;
-    assetActivityTypes: Array<AssetActivityTypeDto>;
+    assetIssueTypes: Array<AssetIssueTypeDto>;
     assetStatus: Array<AssetStatusDto>;
     cleaningStatus: Array<CleaningStatusDto>;
     assetTypes: Array<AssetTypeDto>;

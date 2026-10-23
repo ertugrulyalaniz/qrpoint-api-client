@@ -2,18 +2,18 @@
 /* istanbul ignore file */
 /* tslint:disable */
 /* eslint-disable */
-import type { ActivityDto } from './ActivityDto';
+import type { IssueDto } from './IssueDto';
 export type IndicatorDto = {
-    totalActivityCount: number | string;
-    inProgressActivityCount: number | string;
-    overdueActivityCount: number | string;
-    completedActivityCount: number | string;
+    totalIssueCount: number | string;
+    inProgressIssueCount: number | string;
+    overdueIssueCount: number | string;
+    completedIssueCount: number | string;
     assetCount: number | string;
     deviceCount: number | string;
     locationCount: number | string;
     accountCount: number | string;
     completionRate: number | string;
     slaComplianceRate: number | string;
-    lastActivities: Array<ActivityDto>;
+    lastIssues: Array<IssueDto>;
 };
 

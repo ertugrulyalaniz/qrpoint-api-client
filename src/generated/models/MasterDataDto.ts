@@ -5,6 +5,8 @@
 import type { AssetCategoryDto } from './AssetCategoryDto';
 import type { AssetDto } from './AssetDto';
 import type { CalibrationPlanDto } from './CalibrationPlanDto';
+import type { ChecklistDto } from './ChecklistDto';
+import type { ChecklistStepDto } from './ChecklistStepDto';
 import type { DemandCategoryAssetTypeDto } from './DemandCategoryAssetTypeDto';
 import type { DemandCategoryDto } from './DemandCategoryDto';
 import type { DemandDto } from './DemandDto';
@@ -19,8 +21,6 @@ import type { MaintenancePlanStepDto } from './MaintenancePlanStepDto';
 import type { OrganizationSettingDto } from './OrganizationSettingDto';
 import type { PointAllocationDto } from './PointAllocationDto';
 import type { PointAssetDto } from './PointAssetDto';
-import type { ProcedureDto } from './ProcedureDto';
-import type { ProcedureStepDto } from './ProcedureStepDto';
 import type { RoleDto } from './RoleDto';
 import type { ShiftDto } from './ShiftDto';
 import type { WorkDto } from './WorkDto';
@@ -42,8 +42,8 @@ export type MasterDataDto = {
     organizationSettings: Array<OrganizationSettingDto>;
     pointAllocations: Array<PointAllocationDto>;
     pointAssets: Array<PointAssetDto>;
-    procedures: Array<ProcedureDto>;
-    procedureSteps: Array<ProcedureStepDto>;
+    checklists: Array<ChecklistDto>;
+    checklistSteps: Array<ChecklistStepDto>;
     roles: Array<RoleDto>;
     shifts: Array<ShiftDto>;
     works: Array<WorkDto>;

@@ -2,11 +2,11 @@
 /* istanbul ignore file */
 /* tslint:disable */
 /* eslint-disable */
-import type { ActivityStatusEnum } from './ActivityStatusEnum';
+import type { IssueStatusEnum } from './IssueStatusEnum';
 export type ScanOpsActionDto = {
     actionId?: number | string;
     actionName: string;
-    status: ActivityStatusEnum;
-    activityTypes?: any[] | null;
+    status: IssueStatusEnum;
+    issueTypes?: any[] | null;
 };
 

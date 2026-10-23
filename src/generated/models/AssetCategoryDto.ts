@@ -7,7 +7,7 @@ export type AssetCategoryDto = {
     assetCategoryName?: string;
     organizationId?: number | string;
     parentId?: number | string | null;
-    procedureId?: number | string | null;
+    checklistId?: number | string | null;
     isEnabled?: boolean;
     description?: string | null;
 };
