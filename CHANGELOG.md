@@ -2,6 +2,246 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [2.2.2](https://github.com/ertugrulyalaniz/qrpoint-api-client/compare/v2.2.0...v2.2.2) (2026-10-23)
+
+> Geriye dönük kayıt: bu sürüm 2026-10-23'te npm'e yayınlandı; changelog girdisi ve `v2.2.2` etiketi 2026-12-10'da eklendi. 2.2.1 hiç yayınlanmadı. Yama numarası taşımasına rağmen bu sürüm **kırıcıdır**.
+
+### ⚠ BREAKING CHANGES
+
+* **api:** backend'de Activity → Issue ve Procedure → Checklist yeniden adlandırması. 250 endpoint, 157 model ve 22 servis sınıfı eski adıyla kalktı, yeni adıyla geldi. Toplamlar değişmedi: 1251 endpoint, 807 model, 115 servis.
+
+### Features
+
+* **api:** sync client with backend (+250 endpoint, -250 endpoint, +157 model, -157 model) ([804397d](https://github.com/ertugrulyalaniz/qrpoint-api-client/commit/804397d9a7cf8f2c0e06d8fd66b7dc34d4b86b5a))
+
+#### Yeniden adlandırma kuralı
+
+Değişiklik mekaniktir. Üretilen 922 dosyanın (807 model + 115 servis) 921 tanesi, aşağıdaki kural 2.2.0 çıktısına uygulandığında 2.2.2 ile birebir aynıdır. Tek istisna `IssueTypeDto` (aşağıda).
+
+| 2.2.0 | 2.2.2 |
+| --- | --- |
+| `ActivityProcedure`, `activityProcedure`, `activity-procedure` | `IssueChecklist`, `issueChecklist`, `issue-checklist` |
+| `Activities`, `activities` | `Issues`, `issues` |
+| `Activity`, `activity` | `Issue`, `issue` |
+| `Procedure`, `procedure` | `Checklist`, `checklist` |
+
+Kural sırayla uygulanır ve yol adlarını, servis ve metot adlarını (`postApiOpsActivityCreate` → `postApiOpsIssueCreate`), model adlarını ve alan adlarını (`activityId` → `issueId`, `relatedActivityId` → `relatedIssueId`) aynı şekilde kapsar.
+
+#### Kaynak ve servis eşlemesi (250 endpoint)
+
+| 2.2.0 yolu | 2.2.2 yolu | 2.2.0 servisi | 2.2.2 servisi | Endpoint |
+| --- | --- | --- | --- | --- |
+| `data/activities` | `data/issues` | `DataActivitiesService` | `DataIssuesService` | 16 |
+| `data/activity-attachments` | `data/issue-attachments` | `DataActivityAttachmentsService` | `DataIssueAttachmentsService` | 15 |
+| `data/activity-categories` | `data/issue-categories` | `DataActivityCategoriesService` | `DataIssueCategoriesService` | 8 |
+| `data/activity-creation-modes` | `data/issue-creation-modes` | `DataActivityCreationModesService` | `DataIssueCreationModesService` | 8 |
+| `data/activity-execution-modes` | `data/issue-execution-modes` | `DataActivityExecutionModesService` | `DataIssueExecutionModesService` | 8 |
+| `data/activity-feedbacks` | `data/issue-feedbacks` | `DataActivityFeedbacksService` | `DataIssueFeedbacksService` | 15 |
+| `data/activity-kinds` | `data/issue-kinds` | `DataActivityKindsService` | `DataIssueKindsService` | 8 |
+| `data/activity-occurrence-types` | `data/issue-occurrence-types` | `DataActivityOccurrenceTypesService` | `DataIssueOccurrenceTypesService` | 8 |
+| `data/activity-procedure-step-status` | `data/issue-checklist-step-status` | `DataActivityProcedureStepStatusesService` | `DataIssueChecklistStepStatusesService` | 8 |
+| `data/activity-procedure-steps` | `data/issue-checklist-steps` | `DataActivityProcedureStepsService` | `DataIssueChecklistStepsService` | 15 |
+| `data/activity-procedures` | `data/issue-checklists` | `DataActivityProceduresService` | `DataIssueChecklistsService` | 15 |
+| `data/activity-rules` | `data/issue-rules` | `DataActivityRulesService` | `DataIssueRulesService` | 15 |
+| `data/activity-status` | `data/issue-status` | `DataActivityStatusService` | `DataIssueStatusService` | 8 |
+| `data/activity-templates` | `data/issue-templates` | `DataActivityTemplatesService` | `DataIssueTemplatesService` | 15 |
+| `data/activity-trigger-types` | `data/issue-trigger-types` | `DataActivityTriggerTypesService` | `DataIssueTriggerTypesService` | 8 |
+| `data/activity-type-roles` | `data/issue-type-roles` | `DataActivityTypeRolesService` | `DataIssueTypeRolesService` | 15 |
+| `data/activity-types` | `data/issue-types` | `DataActivityTypesService` | `DataIssueTypesService` | 15 |
+| `data/asset-activity-types` | `data/asset-issue-types` | `DataAssetActivityTypesService` | `DataAssetIssueTypesService` | 15 |
+| `data/procedure-steps` | `data/checklist-steps` | `DataProcedureStepsService` | `DataChecklistStepsService` | 15 |
+| `data/procedures` | `data/checklists` | `DataProceduresService` | `DataChecklistsService` | 15 |
+| `ops/activity` | `ops/issue` | `OpsActivityService` | `OpsIssueService` | 4 |
+| `reports/activities` | `reports/issues` | `ReportsActivitiesService` | `ReportsIssuesService` | 1 |
+
+Her kaynağın alt yolları (işlem kümesi) değişmedi; yalnızca kaynak yolu ve sınıf adı değişti.
+
+#### Kural dışı tek değişiklik
+
+| Model | Değişiklik |
+| --- | --- |
+| `IssueTypeDto` (eski `ActivityTypeDto`) | − `procedureId?: number \| string \| null`. Alan `checklistId` olarak gelmedi, tamamen kalktı. |
+
+#### Adı değişmeyen modellerde alan değişiklikleri
+
+| Model | 2.2.0 | 2.2.2 |
+| --- | --- | --- |
+| `AssetCategoryDto` | `procedureId?: number \| string \| null` | `checklistId?: number \| string \| null` |
+| `IndicatorDto` | `totalActivityCount: number \| string`<br>`inProgressActivityCount: number \| string`<br>`overdueActivityCount: number \| string`<br>`completedActivityCount: number \| string`<br>`lastActivities: Array<ActivityDto>` | `totalIssueCount: number \| string`<br>`inProgressIssueCount: number \| string`<br>`overdueIssueCount: number \| string`<br>`completedIssueCount: number \| string`<br>`lastIssues: Array<IssueDto>` |
+| `LookupDataDto` | `activityCreationModes: Array<ActivityCreationModeDto>`<br>`activityExecutionModes: Array<ActivityExecutionModeDto>`<br>`activityKinds: Array<ActivityKindDto>`<br>`activityOccurrenceTypes: Array<ActivityOccurrenceTypeDto>`<br>`activityStatus: Array<ActivityStatusDto>`<br>`activityTriggerTypes: Array<ActivityTriggerTypeDto>`<br>`activityTypes: Array<ActivityTypeDto>`<br>`assetActivityTypes: Array<AssetActivityTypeDto>` | `issueCreationModes: Array<IssueCreationModeDto>`<br>`issueExecutionModes: Array<IssueExecutionModeDto>`<br>`issueKinds: Array<IssueKindDto>`<br>`issueOccurrenceTypes: Array<IssueOccurrenceTypeDto>`<br>`issueStatus: Array<IssueStatusDto>`<br>`issueTriggerTypes: Array<IssueTriggerTypeDto>`<br>`issueTypes: Array<IssueTypeDto>`<br>`assetIssueTypes: Array<AssetIssueTypeDto>` |
+| `MasterDataDto` | `procedures: Array<ProcedureDto>`<br>`procedureSteps: Array<ProcedureStepDto>` | `checklists: Array<ChecklistDto>`<br>`checklistSteps: Array<ChecklistStepDto>` |
+| `ScanOpsActionDto` | `status: ActivityStatusEnum`<br>`activityTypes?: any[] \| null` | `status: IssueStatusEnum`<br>`issueTypes?: any[] \| null` |
+
+#### Model eşlemesi (32 çekirdek model)
+
+| 2.2.0 | 2.2.2 |
+| --- | --- |
+| `ActivityAttachmentDto` | `IssueAttachmentDto` |
+| `ActivityCategoryDto` | `IssueCategoryDto` |
+| `ActivityCreationModeDto` | `IssueCreationModeDto` |
+| `ActivityDto` | `IssueDto` |
+| `ActivityExecutionModeDto` | `IssueExecutionModeDto` |
+| `ActivityFeedbackDto` | `IssueFeedbackDto` |
+| `ActivityKindDto` | `IssueKindDto` |
+| `ActivityOccurrenceTypeDto` | `IssueOccurrenceTypeDto` |
+| `ActivityProcedureDto` | `IssueChecklistDto` |
+| `ActivityProcedureStepDto` | `IssueChecklistStepDto` |
+| `ActivityProcedureStepStatusDto` | `IssueChecklistStepStatusDto` |
+| `ActivityRuleDto` | `IssueRuleDto` |
+| `ActivityStatusDto` | `IssueStatusDto` |
+| `ActivityStatusEnum` | `IssueStatusEnum` |
+| `ActivityTemplateDto` | `IssueTemplateDto` |
+| `ActivityTriggerTypeDto` | `IssueTriggerTypeDto` |
+| `ActivityTypeDto` | `IssueTypeDto` |
+| `ActivityTypeRoleDto` | `IssueTypeRoleDto` |
+| `AssetActivityTypeDto` | `AssetIssueTypeDto` |
+| `CancelActivityOpsData` | `CancelIssueOpsData` |
+| `CancelActivityOpsResult` | `CancelIssueOpsResult` |
+| `CompleteActivityAttachment` | `CompleteIssueAttachment` |
+| `CompleteActivityOpsData` | `CompleteIssueOpsData` |
+| `CompleteActivityOpsResult` | `CompleteIssueOpsResult` |
+| `CreateActivityOpsData` | `CreateIssueOpsData` |
+| `CreateActivityOpsResult` | `CreateIssueOpsResult` |
+| `GetCurrentActivitiesResult` | `GetCurrentIssuesResult` |
+| `ProcedureDto` | `ChecklistDto` |
+| `ProcedureStepDto` | `ChecklistStepDto` |
+| `ScanOpsActivityTypeDto` | `ScanOpsIssueTypeDto` |
+| `StartActivityOpsData` | `StartIssueOpsData` |
+| `StartActivityOpsResult` | `StartIssueOpsResult` |
+
+<details>
+<summary>Sarmalayıcı modeller (125): <code>ApiCommandRequestOf…</code>, <code>ApiQueryRequestOf…</code>, <code>ApiResponseOf…</code>, <code>PagedResultOf…</code></summary>
+
+| 2.2.0 | 2.2.2 |
+| --- | --- |
+| `ApiCommandRequestOfActivityAttachmentDtoAndEmptyOptions` | `ApiCommandRequestOfIssueAttachmentDtoAndEmptyOptions` |
+| `ApiCommandRequestOfActivityDtoAndEmptyOptions` | `ApiCommandRequestOfIssueDtoAndEmptyOptions` |
+| `ApiCommandRequestOfActivityFeedbackDtoAndEmptyOptions` | `ApiCommandRequestOfIssueFeedbackDtoAndEmptyOptions` |
+| `ApiCommandRequestOfActivityProcedureDtoAndEmptyOptions` | `ApiCommandRequestOfIssueChecklistDtoAndEmptyOptions` |
+| `ApiCommandRequestOfActivityProcedureStepDtoAndEmptyOptions` | `ApiCommandRequestOfIssueChecklistStepDtoAndEmptyOptions` |
+| `ApiCommandRequestOfActivityRuleDtoAndEmptyOptions` | `ApiCommandRequestOfIssueRuleDtoAndEmptyOptions` |
+| `ApiCommandRequestOfActivityTemplateDtoAndEmptyOptions` | `ApiCommandRequestOfIssueTemplateDtoAndEmptyOptions` |
+| `ApiCommandRequestOfActivityTypeDtoAndEmptyOptions` | `ApiCommandRequestOfIssueTypeDtoAndEmptyOptions` |
+| `ApiCommandRequestOfActivityTypeRoleDtoAndEmptyOptions` | `ApiCommandRequestOfIssueTypeRoleDtoAndEmptyOptions` |
+| `ApiCommandRequestOfAssetActivityTypeDtoAndEmptyOptions` | `ApiCommandRequestOfAssetIssueTypeDtoAndEmptyOptions` |
+| `ApiCommandRequestOfCancelActivityOpsData` | `ApiCommandRequestOfCancelIssueOpsData` |
+| `ApiCommandRequestOfCompleteActivityOpsData` | `ApiCommandRequestOfCompleteIssueOpsData` |
+| `ApiCommandRequestOfCreateActivityOpsData` | `ApiCommandRequestOfCreateIssueOpsData` |
+| `ApiCommandRequestOfListOfActivityAttachmentDtoAndBatchCommandOptions` | `ApiCommandRequestOfListOfIssueAttachmentDtoAndBatchCommandOptions` |
+| `ApiCommandRequestOfListOfActivityAttachmentDtoAndEmptyOptions` | `ApiCommandRequestOfListOfIssueAttachmentDtoAndEmptyOptions` |
+| `ApiCommandRequestOfListOfActivityDtoAndBatchCommandOptions` | `ApiCommandRequestOfListOfIssueDtoAndBatchCommandOptions` |
+| `ApiCommandRequestOfListOfActivityDtoAndEmptyOptions` | `ApiCommandRequestOfListOfIssueDtoAndEmptyOptions` |
+| `ApiCommandRequestOfListOfActivityFeedbackDtoAndBatchCommandOptions` | `ApiCommandRequestOfListOfIssueFeedbackDtoAndBatchCommandOptions` |
+| `ApiCommandRequestOfListOfActivityFeedbackDtoAndEmptyOptions` | `ApiCommandRequestOfListOfIssueFeedbackDtoAndEmptyOptions` |
+| `ApiCommandRequestOfListOfActivityProcedureDtoAndBatchCommandOptions` | `ApiCommandRequestOfListOfIssueChecklistDtoAndBatchCommandOptions` |
+| `ApiCommandRequestOfListOfActivityProcedureDtoAndEmptyOptions` | `ApiCommandRequestOfListOfIssueChecklistDtoAndEmptyOptions` |
+| `ApiCommandRequestOfListOfActivityProcedureStepDtoAndBatchCommandOptions` | `ApiCommandRequestOfListOfIssueChecklistStepDtoAndBatchCommandOptions` |
+| `ApiCommandRequestOfListOfActivityProcedureStepDtoAndEmptyOptions` | `ApiCommandRequestOfListOfIssueChecklistStepDtoAndEmptyOptions` |
+| `ApiCommandRequestOfListOfActivityRuleDtoAndBatchCommandOptions` | `ApiCommandRequestOfListOfIssueRuleDtoAndBatchCommandOptions` |
+| `ApiCommandRequestOfListOfActivityRuleDtoAndEmptyOptions` | `ApiCommandRequestOfListOfIssueRuleDtoAndEmptyOptions` |
+| `ApiCommandRequestOfListOfActivityTemplateDtoAndBatchCommandOptions` | `ApiCommandRequestOfListOfIssueTemplateDtoAndBatchCommandOptions` |
+| `ApiCommandRequestOfListOfActivityTemplateDtoAndEmptyOptions` | `ApiCommandRequestOfListOfIssueTemplateDtoAndEmptyOptions` |
+| `ApiCommandRequestOfListOfActivityTypeDtoAndBatchCommandOptions` | `ApiCommandRequestOfListOfIssueTypeDtoAndBatchCommandOptions` |
+| `ApiCommandRequestOfListOfActivityTypeDtoAndEmptyOptions` | `ApiCommandRequestOfListOfIssueTypeDtoAndEmptyOptions` |
+| `ApiCommandRequestOfListOfActivityTypeRoleDtoAndBatchCommandOptions` | `ApiCommandRequestOfListOfIssueTypeRoleDtoAndBatchCommandOptions` |
+| `ApiCommandRequestOfListOfActivityTypeRoleDtoAndEmptyOptions` | `ApiCommandRequestOfListOfIssueTypeRoleDtoAndEmptyOptions` |
+| `ApiCommandRequestOfListOfAssetActivityTypeDtoAndBatchCommandOptions` | `ApiCommandRequestOfListOfAssetIssueTypeDtoAndBatchCommandOptions` |
+| `ApiCommandRequestOfListOfAssetActivityTypeDtoAndEmptyOptions` | `ApiCommandRequestOfListOfAssetIssueTypeDtoAndEmptyOptions` |
+| `ApiCommandRequestOfListOfProcedureDtoAndBatchCommandOptions` | `ApiCommandRequestOfListOfChecklistDtoAndBatchCommandOptions` |
+| `ApiCommandRequestOfListOfProcedureDtoAndEmptyOptions` | `ApiCommandRequestOfListOfChecklistDtoAndEmptyOptions` |
+| `ApiCommandRequestOfListOfProcedureStepDtoAndBatchCommandOptions` | `ApiCommandRequestOfListOfChecklistStepDtoAndBatchCommandOptions` |
+| `ApiCommandRequestOfListOfProcedureStepDtoAndEmptyOptions` | `ApiCommandRequestOfListOfChecklistStepDtoAndEmptyOptions` |
+| `ApiCommandRequestOfProcedureDtoAndEmptyOptions` | `ApiCommandRequestOfChecklistDtoAndEmptyOptions` |
+| `ApiCommandRequestOfProcedureStepDtoAndEmptyOptions` | `ApiCommandRequestOfChecklistStepDtoAndEmptyOptions` |
+| `ApiCommandRequestOfStartActivityOpsData` | `ApiCommandRequestOfStartIssueOpsData` |
+| `ApiResponseOfActivityAttachmentDto` | `ApiResponseOfIssueAttachmentDto` |
+| `ApiResponseOfActivityCategoryDto` | `ApiResponseOfIssueCategoryDto` |
+| `ApiResponseOfActivityCreationModeDto` | `ApiResponseOfIssueCreationModeDto` |
+| `ApiResponseOfActivityDto` | `ApiResponseOfIssueDto` |
+| `ApiResponseOfActivityExecutionModeDto` | `ApiResponseOfIssueExecutionModeDto` |
+| `ApiResponseOfActivityFeedbackDto` | `ApiResponseOfIssueFeedbackDto` |
+| `ApiResponseOfActivityKindDto` | `ApiResponseOfIssueKindDto` |
+| `ApiResponseOfActivityOccurrenceTypeDto` | `ApiResponseOfIssueOccurrenceTypeDto` |
+| `ApiResponseOfActivityProcedureDto` | `ApiResponseOfIssueChecklistDto` |
+| `ApiResponseOfActivityProcedureStepDto` | `ApiResponseOfIssueChecklistStepDto` |
+| `ApiResponseOfActivityProcedureStepStatusDto` | `ApiResponseOfIssueChecklistStepStatusDto` |
+| `ApiResponseOfActivityRuleDto` | `ApiResponseOfIssueRuleDto` |
+| `ApiResponseOfActivityStatusDto` | `ApiResponseOfIssueStatusDto` |
+| `ApiResponseOfActivityTemplateDto` | `ApiResponseOfIssueTemplateDto` |
+| `ApiResponseOfActivityTriggerTypeDto` | `ApiResponseOfIssueTriggerTypeDto` |
+| `ApiResponseOfActivityTypeDto` | `ApiResponseOfIssueTypeDto` |
+| `ApiResponseOfActivityTypeRoleDto` | `ApiResponseOfIssueTypeRoleDto` |
+| `ApiResponseOfAssetActivityTypeDto` | `ApiResponseOfAssetIssueTypeDto` |
+| `ApiResponseOfCancelActivityOpsResult` | `ApiResponseOfCancelIssueOpsResult` |
+| `ApiResponseOfCompleteActivityOpsResult` | `ApiResponseOfCompleteIssueOpsResult` |
+| `ApiResponseOfCreateActivityOpsResult` | `ApiResponseOfCreateIssueOpsResult` |
+| `ApiResponseOfGetCurrentActivitiesResult` | `ApiResponseOfGetCurrentIssuesResult` |
+| `ApiResponseOfIReadOnlyListOfActivityAttachmentDto` | `ApiResponseOfIReadOnlyListOfIssueAttachmentDto` |
+| `ApiResponseOfIReadOnlyListOfActivityCategoryDto` | `ApiResponseOfIReadOnlyListOfIssueCategoryDto` |
+| `ApiResponseOfIReadOnlyListOfActivityCreationModeDto` | `ApiResponseOfIReadOnlyListOfIssueCreationModeDto` |
+| `ApiResponseOfIReadOnlyListOfActivityDto` | `ApiResponseOfIReadOnlyListOfIssueDto` |
+| `ApiResponseOfIReadOnlyListOfActivityExecutionModeDto` | `ApiResponseOfIReadOnlyListOfIssueExecutionModeDto` |
+| `ApiResponseOfIReadOnlyListOfActivityFeedbackDto` | `ApiResponseOfIReadOnlyListOfIssueFeedbackDto` |
+| `ApiResponseOfIReadOnlyListOfActivityKindDto` | `ApiResponseOfIReadOnlyListOfIssueKindDto` |
+| `ApiResponseOfIReadOnlyListOfActivityOccurrenceTypeDto` | `ApiResponseOfIReadOnlyListOfIssueOccurrenceTypeDto` |
+| `ApiResponseOfIReadOnlyListOfActivityProcedureDto` | `ApiResponseOfIReadOnlyListOfIssueChecklistDto` |
+| `ApiResponseOfIReadOnlyListOfActivityProcedureStepDto` | `ApiResponseOfIReadOnlyListOfIssueChecklistStepDto` |
+| `ApiResponseOfIReadOnlyListOfActivityProcedureStepStatusDto` | `ApiResponseOfIReadOnlyListOfIssueChecklistStepStatusDto` |
+| `ApiResponseOfIReadOnlyListOfActivityRuleDto` | `ApiResponseOfIReadOnlyListOfIssueRuleDto` |
+| `ApiResponseOfIReadOnlyListOfActivityStatusDto` | `ApiResponseOfIReadOnlyListOfIssueStatusDto` |
+| `ApiResponseOfIReadOnlyListOfActivityTemplateDto` | `ApiResponseOfIReadOnlyListOfIssueTemplateDto` |
+| `ApiResponseOfIReadOnlyListOfActivityTriggerTypeDto` | `ApiResponseOfIReadOnlyListOfIssueTriggerTypeDto` |
+| `ApiResponseOfIReadOnlyListOfActivityTypeDto` | `ApiResponseOfIReadOnlyListOfIssueTypeDto` |
+| `ApiResponseOfIReadOnlyListOfActivityTypeRoleDto` | `ApiResponseOfIReadOnlyListOfIssueTypeRoleDto` |
+| `ApiResponseOfIReadOnlyListOfAssetActivityTypeDto` | `ApiResponseOfIReadOnlyListOfAssetIssueTypeDto` |
+| `ApiResponseOfIReadOnlyListOfProcedureDto` | `ApiResponseOfIReadOnlyListOfChecklistDto` |
+| `ApiResponseOfIReadOnlyListOfProcedureStepDto` | `ApiResponseOfIReadOnlyListOfChecklistStepDto` |
+| `ApiResponseOfPagedResultOfActivityAttachmentDto` | `ApiResponseOfPagedResultOfIssueAttachmentDto` |
+| `ApiResponseOfPagedResultOfActivityCategoryDto` | `ApiResponseOfPagedResultOfIssueCategoryDto` |
+| `ApiResponseOfPagedResultOfActivityCreationModeDto` | `ApiResponseOfPagedResultOfIssueCreationModeDto` |
+| `ApiResponseOfPagedResultOfActivityDto` | `ApiResponseOfPagedResultOfIssueDto` |
+| `ApiResponseOfPagedResultOfActivityExecutionModeDto` | `ApiResponseOfPagedResultOfIssueExecutionModeDto` |
+| `ApiResponseOfPagedResultOfActivityFeedbackDto` | `ApiResponseOfPagedResultOfIssueFeedbackDto` |
+| `ApiResponseOfPagedResultOfActivityKindDto` | `ApiResponseOfPagedResultOfIssueKindDto` |
+| `ApiResponseOfPagedResultOfActivityOccurrenceTypeDto` | `ApiResponseOfPagedResultOfIssueOccurrenceTypeDto` |
+| `ApiResponseOfPagedResultOfActivityProcedureDto` | `ApiResponseOfPagedResultOfIssueChecklistDto` |
+| `ApiResponseOfPagedResultOfActivityProcedureStepDto` | `ApiResponseOfPagedResultOfIssueChecklistStepDto` |
+| `ApiResponseOfPagedResultOfActivityProcedureStepStatusDto` | `ApiResponseOfPagedResultOfIssueChecklistStepStatusDto` |
+| `ApiResponseOfPagedResultOfActivityRuleDto` | `ApiResponseOfPagedResultOfIssueRuleDto` |
+| `ApiResponseOfPagedResultOfActivityStatusDto` | `ApiResponseOfPagedResultOfIssueStatusDto` |
+| `ApiResponseOfPagedResultOfActivityTemplateDto` | `ApiResponseOfPagedResultOfIssueTemplateDto` |
+| `ApiResponseOfPagedResultOfActivityTriggerTypeDto` | `ApiResponseOfPagedResultOfIssueTriggerTypeDto` |
+| `ApiResponseOfPagedResultOfActivityTypeDto` | `ApiResponseOfPagedResultOfIssueTypeDto` |
+| `ApiResponseOfPagedResultOfActivityTypeRoleDto` | `ApiResponseOfPagedResultOfIssueTypeRoleDto` |
+| `ApiResponseOfPagedResultOfAssetActivityTypeDto` | `ApiResponseOfPagedResultOfAssetIssueTypeDto` |
+| `ApiResponseOfPagedResultOfProcedureDto` | `ApiResponseOfPagedResultOfChecklistDto` |
+| `ApiResponseOfPagedResultOfProcedureStepDto` | `ApiResponseOfPagedResultOfChecklistStepDto` |
+| `ApiResponseOfProcedureDto` | `ApiResponseOfChecklistDto` |
+| `ApiResponseOfProcedureStepDto` | `ApiResponseOfChecklistStepDto` |
+| `ApiResponseOfStartActivityOpsResult` | `ApiResponseOfStartIssueOpsResult` |
+| `PagedResultOfActivityAttachmentDto` | `PagedResultOfIssueAttachmentDto` |
+| `PagedResultOfActivityCategoryDto` | `PagedResultOfIssueCategoryDto` |
+| `PagedResultOfActivityCreationModeDto` | `PagedResultOfIssueCreationModeDto` |
+| `PagedResultOfActivityDto` | `PagedResultOfIssueDto` |
+| `PagedResultOfActivityExecutionModeDto` | `PagedResultOfIssueExecutionModeDto` |
+| `PagedResultOfActivityFeedbackDto` | `PagedResultOfIssueFeedbackDto` |
+| `PagedResultOfActivityKindDto` | `PagedResultOfIssueKindDto` |
+| `PagedResultOfActivityOccurrenceTypeDto` | `PagedResultOfIssueOccurrenceTypeDto` |
+| `PagedResultOfActivityProcedureDto` | `PagedResultOfIssueChecklistDto` |
+| `PagedResultOfActivityProcedureStepDto` | `PagedResultOfIssueChecklistStepDto` |
+| `PagedResultOfActivityProcedureStepStatusDto` | `PagedResultOfIssueChecklistStepStatusDto` |
+| `PagedResultOfActivityRuleDto` | `PagedResultOfIssueRuleDto` |
+| `PagedResultOfActivityStatusDto` | `PagedResultOfIssueStatusDto` |
+| `PagedResultOfActivityTemplateDto` | `PagedResultOfIssueTemplateDto` |
+| `PagedResultOfActivityTriggerTypeDto` | `PagedResultOfIssueTriggerTypeDto` |
+| `PagedResultOfActivityTypeDto` | `PagedResultOfIssueTypeDto` |
+| `PagedResultOfActivityTypeRoleDto` | `PagedResultOfIssueTypeRoleDto` |
+| `PagedResultOfAssetActivityTypeDto` | `PagedResultOfAssetIssueTypeDto` |
+| `PagedResultOfProcedureDto` | `PagedResultOfChecklistDto` |
+| `PagedResultOfProcedureStepDto` | `PagedResultOfChecklistStepDto` |
+
+</details>
+
 ## [2.2.0](https://github.com/ertugrulyalaniz/qrpoint-api-client/compare/v2.1.0...v2.2.0) (2026-09-27)
 
 
