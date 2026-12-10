@@ -4,6 +4,7 @@
 /* eslint-disable */
 export type DemandCategoryDto = {
     demandCategoryId?: number | string;
+    workflowId?: number | string | null;
     demandCategoryName?: string;
     organizationId?: number | string;
     parentId?: number | string | null;

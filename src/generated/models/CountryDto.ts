@@ -4,10 +4,10 @@
 /* eslint-disable */
 export type CountryDto = {
     countryId?: number | string;
-    countryCode?: string;
+    countryCode?: string | null;
     countryName?: string;
     originalName?: string | null;
-    iso?: number | string;
+    iso?: number | string | null;
     phoneCode?: string | null;
     isEnabled?: boolean;
 };

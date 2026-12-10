@@ -7,6 +7,8 @@ export type DemandDto = {
     demandName?: string;
     organizationId?: number | string;
     categoryId?: number | string;
+    overdueAfter?: string | null;
+    expireDuration?: string | null;
     isEnabled?: boolean;
     description?: string | null;
 };

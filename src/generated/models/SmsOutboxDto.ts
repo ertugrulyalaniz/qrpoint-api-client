@@ -5,11 +5,14 @@
 export type SmsOutboxDto = {
     smsOutboxId?: number | string;
     smsTo?: string;
-    body?: string;
+    body?: string | null;
     maxTryCount?: number | string;
     tryCount?: number | string;
     statusId?: number | string;
-    sendDate?: string | null;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    sendDate?: number | null;
     resultCode?: number | string | null;
     resultText?: string | null;
     timerId?: string | null;

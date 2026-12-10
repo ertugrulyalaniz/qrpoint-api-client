@@ -13,11 +13,20 @@ export type AssetDto = {
     brandId?: number | string | null;
     brandModelId?: number | string | null;
     serialNo?: string | null;
-    expireDate?: any;
-    validUntil?: any;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    expireDate?: number | null;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    validUntil?: number | null;
     efficiencyRate?: number | string | null;
     hasWarranty?: boolean;
-    warrantyExpireDate?: any;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    warrantyExpireDate?: number | null;
     isOutsourced?: boolean;
     outsourceTypeId?: number | string | null;
     outsourceFirmId?: number | string | null;

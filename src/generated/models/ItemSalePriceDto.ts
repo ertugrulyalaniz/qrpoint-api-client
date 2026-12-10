@@ -10,8 +10,14 @@ export type ItemSalePriceDto = {
     unitPrice?: number | string;
     vatRate?: number | string;
     isTaxIncluded?: boolean;
-    startDate?: string;
-    endDate?: string | null;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    startDate?: number;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    endDate?: number | null;
     isDefault?: boolean;
     priority?: number | string;
     isEnabled?: boolean;

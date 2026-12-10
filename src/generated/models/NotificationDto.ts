@@ -4,11 +4,17 @@
 /* eslint-disable */
 export type NotificationDto = {
     notificationId?: number | string;
-    notificationDate?: any;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    notificationDate?: number;
     heading?: string;
     content?: string;
     linkUrl?: string;
-    expireDate?: any;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    expireDate?: number | null;
     isActive?: boolean;
 };
 

@@ -8,10 +8,19 @@ export type AgreementDto = {
     userId?: number | string;
     accountId?: number | string;
     isEnabled?: boolean;
-    expireTime?: any;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    expireTime?: number;
     isExpired?: boolean;
-    expiredTime?: any;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    expiredTime?: number | null;
     approved?: boolean;
-    approvedTime?: any;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    approvedTime?: number | null;
 };
 

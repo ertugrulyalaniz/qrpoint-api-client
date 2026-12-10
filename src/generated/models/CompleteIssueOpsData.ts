@@ -3,7 +3,10 @@
 /* tslint:disable */
 /* eslint-disable */
 export type CompleteIssueOpsData = {
-    pointId: number | string;
+    issueId: number | string | null;
+    locationId: number | string | null;
+    pointId: number | string | null;
+    assetId: number | string | null;
     comment: string;
     feedbackScore?: number | string | null;
     feedbackComment?: string | null;

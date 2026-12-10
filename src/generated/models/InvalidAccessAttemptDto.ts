@@ -4,14 +4,20 @@
 /* eslint-disable */
 export type InvalidAccessAttemptDto = {
     invalidAccessAttemptId?: number | string;
-    attemptTime?: any;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    attemptTime?: number;
     deviceCode?: string;
     platform?: string;
     phoneNumber?: string;
     ipAddress?: string;
     attemptCount?: number | string;
     reasonId?: number | string;
-    expireTime?: any;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    expireTime?: number;
     isExpired?: boolean;
 };
 

@@ -61,7 +61,6 @@ export class OrganizationSettingsService {
             },
             errors: {
                 401: `Unauthorized`,
-                404: `Not Found`,
             },
         });
     }

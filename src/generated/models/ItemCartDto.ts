@@ -13,8 +13,14 @@ export type ItemCartDto = {
     discountTotal?: number | string;
     taxTotal?: number | string;
     grandTotal?: number | string;
-    expiresAt?: string | null;
-    checkedOutAt?: string | null;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    expiresAt?: number | null;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    checkedOutAt?: number | null;
     isEnabled?: boolean;
     description?: string | null;
 };

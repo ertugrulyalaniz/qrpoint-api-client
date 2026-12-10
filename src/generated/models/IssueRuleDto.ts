@@ -9,7 +9,10 @@ export type IssueRuleDto = {
     triggerTypeId?: number | string;
     cronExpression?: string | null;
     expireDuration?: string | null;
-    lastRunAt?: any;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    lastRunAt?: number | null;
     isEnabled?: boolean;
 };
 

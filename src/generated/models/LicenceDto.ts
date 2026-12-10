@@ -8,9 +8,15 @@ export type LicenceDto = {
     licenceToken?: string | null;
     maxAccounts?: number | string | null;
     maxAssets?: number | string | null;
-    expireTime?: any;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    expireTime?: number | null;
     isExpired?: boolean | null;
-    expiredTime?: any;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    expiredTime?: number | null;
     isEnabled?: boolean;
     description?: string | null;
 };

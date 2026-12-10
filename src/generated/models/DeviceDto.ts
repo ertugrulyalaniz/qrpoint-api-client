@@ -4,6 +4,7 @@
 /* eslint-disable */
 export type DeviceDto = {
     deviceId?: number | string;
+    deviceName?: string;
     deviceTypeId?: number | string;
     organizationId?: number | string;
     isEnabled?: boolean;

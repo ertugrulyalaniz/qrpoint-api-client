@@ -16,7 +16,13 @@ export type StorageItemDto = {
     isCommitted?: boolean;
     isEnabled?: boolean;
     description?: string | null;
-    createdAt?: any;
-    committedAt?: any;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    createdAt?: number | null;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    committedAt?: number | null;
 };
 

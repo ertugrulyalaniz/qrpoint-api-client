@@ -4,7 +4,12 @@
 /* eslint-disable */
 export type IssueDto = {
     issueId?: number | string;
-    issueTime?: any;
+    stateId?: number | string | null;
+    workflowId?: number | string | null;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    issueTime?: number;
     issueKindId?: number | string;
     issueTypeId?: number | string;
     issueCategoryId?: number | string | null;
@@ -15,29 +20,69 @@ export type IssueDto = {
     organizationId?: number | string;
     shiftId?: number | string | null;
     pointId?: number | string | null;
-    assetId?: number | string;
+    locationId?: number | string | null;
+    assetId?: number | string | null;
     demandId?: number | string | null;
+    faultId?: number | string | null;
     assignedTo?: number | string | null;
     openedBy?: number | string | null;
     isApprovalRequired?: boolean;
     approvedBy?: number | string | null;
     startedBy?: number | string | null;
     completedBy?: number | string | null;
+    resetBy?: number | string | null;
+    restartBy?: number | string | null;
     cancelledBy?: number | string | null;
-    scheduledTime?: any;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    scheduledTime?: number | null;
+    overdueAfter?: string | null;
     expireDuration?: string | null;
     plannedDuration?: string | null;
     actualDuration?: string | null;
-    startedAt?: any;
-    completedAt?: any;
-    cancelledAt?: any;
-    postponedAt?: any;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    startedAt?: number | null;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    completedAt?: number | null;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    cancelledAt?: number | null;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    resetAt?: number | null;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    restartAt?: number | null;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    postponedAt?: number | null;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    responseDueAt?: number | null;
+    isResponseOverdue?: boolean;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    rejectedAt?: number | null;
     statusId?: number | string;
     isEnabled?: boolean;
     efficiency?: number | string | null;
     qualityScore?: number | string | null;
     comment?: string | null;
     cancellationReason?: string | null;
+    resetReason?: string | null;
+    restartReason?: string | null;
     postponedReason?: string | null;
+    rejectedReason?: string | null;
 };
 

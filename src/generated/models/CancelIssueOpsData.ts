@@ -3,7 +3,11 @@
 /* tslint:disable */
 /* eslint-disable */
 export type CancelIssueOpsData = {
-    pointId: number | string;
+    pointId: number | string | null;
     cancellationReason: string;
+    issueId?: number | string | null;
+    issueTypeId?: number | string | null;
+    createReplacement?: boolean;
+    assetId?: number | string | null;
 };
 

@@ -7,9 +7,15 @@ export type LicencedModuleDto = {
     organizationId?: number | string;
     licenceId?: number | string;
     moduleId?: number | string;
-    expireTime?: string | null;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    expireTime?: number | null;
     isExpired?: boolean | null;
-    expiredTime?: string | null;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    expiredTime?: number | null;
     isEnabled?: boolean;
 };
 

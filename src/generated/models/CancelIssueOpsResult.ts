@@ -4,5 +4,6 @@
 /* eslint-disable */
 export type CancelIssueOpsResult = {
     canceled: boolean;
+    replacementIssueId?: number | string | null;
 };
 

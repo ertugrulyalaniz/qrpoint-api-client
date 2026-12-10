@@ -4,8 +4,9 @@
 /* eslint-disable */
 export type StartIssueOpsData = {
     issueId: number | string | null;
-    pointId: number | string;
+    pointId: number | string | null;
     issueType: string | null;
     issueTypeId: number | string | null;
+    assetId?: number | string | null;
 };
 

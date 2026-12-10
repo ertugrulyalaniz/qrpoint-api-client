@@ -16,10 +16,22 @@ export type ItemOrderDto = {
     grandTotal?: number | string;
     billingAddressId?: number | string | null;
     shippingAddressId?: number | string | null;
-    orderedAt?: string;
-    approvedAt?: string | null;
-    cancelledAt?: string | null;
-    completedAt?: string | null;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    orderedAt?: number;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    approvedAt?: number | null;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    cancelledAt?: number | null;
+    /**
+     * Unix timestamp in seconds (JSON integer). ISO 8601 strings and milliseconds are not supported.
+     */
+    completedAt?: number | null;
     isEnabled?: boolean;
     description?: string | null;
 };
