@@ -20,14 +20,14 @@ export class DataAssetRolesService {
      * @returns ApiResponseOfAssetRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetRolesGetbyid(
+    public static postApiDataAssetRolesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfAssetRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-roles/getbyid',
+            url: '/api/data/asset-roles/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataAssetRolesService {
      * @returns ApiResponseOfIReadOnlyListOfAssetRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetRolesGetbyids(
+    public static postApiDataAssetRolesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAssetRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-roles/getbyids',
+            url: '/api/data/asset-roles/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataAssetRolesService {
      * @returns ApiResponseOfIReadOnlyListOfAssetRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetRolesGetall(
+    public static postApiDataAssetRolesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAssetRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-roles/getall',
+            url: '/api/data/asset-roles/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataAssetRolesService {
      * @returns ApiResponseOfPagedResultOfAssetRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetRolesGetpaged(
+    public static postApiDataAssetRolesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfAssetRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-roles/getpaged',
+            url: '/api/data/asset-roles/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -111,13 +111,13 @@ export class DataAssetRolesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetRolesGetstatistics(
+    public static postApiDataAssetRolesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-roles/getstatistics',
+            url: '/api/data/asset-roles/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

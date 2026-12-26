@@ -3,7 +3,7 @@
 /* tslint:disable */
 /* eslint-disable */
 export type LoginApiRequest = {
-    phoneNumber: string;
     pin: string;
+    phoneNumber: string;
 };
 

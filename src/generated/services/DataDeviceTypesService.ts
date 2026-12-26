@@ -20,14 +20,14 @@ export class DataDeviceTypesService {
      * @returns ApiResponseOfDeviceTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataDeviceTypesDeletedGetbyid(
+    public static postApiDataDeviceTypesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfDeviceTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/device-types/deleted/getbyid',
+            url: '/api/data/device-types/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataDeviceTypesService {
      * @returns ApiResponseOfIReadOnlyListOfDeviceTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataDeviceTypesDeletedGetall(
+    public static postApiDataDeviceTypesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfDeviceTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/device-types/deleted/getall',
+            url: '/api/data/device-types/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataDeviceTypesService {
      * @returns ApiResponseOfPagedResultOfDeviceTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataDeviceTypesDeletedGetpaged(
+    public static postApiDataDeviceTypesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfDeviceTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/device-types/deleted/getpaged',
+            url: '/api/data/device-types/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataDeviceTypesService {
      * @returns ApiResponseOfDeviceTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataDeviceTypesGetbyid(
+    public static postApiDataDeviceTypesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfDeviceTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/device-types/getbyid',
+            url: '/api/data/device-types/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -112,14 +112,14 @@ export class DataDeviceTypesService {
      * @returns ApiResponseOfIReadOnlyListOfDeviceTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataDeviceTypesGetbyids(
+    public static postApiDataDeviceTypesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfDeviceTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/device-types/getbyids',
+            url: '/api/data/device-types/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -135,14 +135,14 @@ export class DataDeviceTypesService {
      * @returns ApiResponseOfIReadOnlyListOfDeviceTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataDeviceTypesGetall(
+    public static postApiDataDeviceTypesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfDeviceTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/device-types/getall',
+            url: '/api/data/device-types/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -158,14 +158,14 @@ export class DataDeviceTypesService {
      * @returns ApiResponseOfPagedResultOfDeviceTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataDeviceTypesGetpaged(
+    public static postApiDataDeviceTypesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfDeviceTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/device-types/getpaged',
+            url: '/api/data/device-types/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -180,13 +180,13 @@ export class DataDeviceTypesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataDeviceTypesGetstatistics(
+    public static postApiDataDeviceTypesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/device-types/getstatistics',
+            url: '/api/data/device-types/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

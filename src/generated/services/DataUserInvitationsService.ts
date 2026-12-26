@@ -25,14 +25,14 @@ export class DataUserInvitationsService {
      * @returns ApiResponseOfUserInvitationDto OK
      * @throws ApiError
      */
-    public static postApiDataUserInvitationsDeletedGetbyid(
+    public static postApiDataUserInvitationsDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfUserInvitationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/user-invitations/deleted/getbyid',
+            url: '/api/data/user-invitations/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataUserInvitationsService {
      * @returns ApiResponseOfIReadOnlyListOfUserInvitationDto OK
      * @throws ApiError
      */
-    public static postApiDataUserInvitationsDeletedGetall(
+    public static postApiDataUserInvitationsDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfUserInvitationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/user-invitations/deleted/getall',
+            url: '/api/data/user-invitations/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataUserInvitationsService {
      * @returns ApiResponseOfPagedResultOfUserInvitationDto OK
      * @throws ApiError
      */
-    public static postApiDataUserInvitationsDeletedGetpaged(
+    public static postApiDataUserInvitationsDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfUserInvitationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/user-invitations/deleted/getpaged',
+            url: '/api/data/user-invitations/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataUserInvitationsService {
      * @returns ApiResponseOfUserInvitationDto OK
      * @throws ApiError
      */
-    public static postApiDataUserInvitationsGetbyid(
+    public static postApiDataUserInvitationsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfUserInvitationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/user-invitations/getbyid',
+            url: '/api/data/user-invitations/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataUserInvitationsService {
      * @returns ApiResponseOfIReadOnlyListOfUserInvitationDto OK
      * @throws ApiError
      */
-    public static postApiDataUserInvitationsGetbyids(
+    public static postApiDataUserInvitationsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfUserInvitationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/user-invitations/getbyids',
+            url: '/api/data/user-invitations/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataUserInvitationsService {
      * @returns ApiResponseOfIReadOnlyListOfUserInvitationDto OK
      * @throws ApiError
      */
-    public static postApiDataUserInvitationsGetall(
+    public static postApiDataUserInvitationsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfUserInvitationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/user-invitations/getall',
+            url: '/api/data/user-invitations/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataUserInvitationsService {
      * @returns ApiResponseOfPagedResultOfUserInvitationDto OK
      * @throws ApiError
      */
-    public static postApiDataUserInvitationsGetpaged(
+    public static postApiDataUserInvitationsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfUserInvitationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/user-invitations/getpaged',
+            url: '/api/data/user-invitations/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataUserInvitationsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataUserInvitationsGetstatistics(
+    public static postApiDataUserInvitationsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/user-invitations/getstatistics',
+            url: '/api/data/user-invitations/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

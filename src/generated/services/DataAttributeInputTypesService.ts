@@ -20,14 +20,14 @@ export class DataAttributeInputTypesService {
      * @returns ApiResponseOfAttributeInputTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAttributeInputTypesGetbyid(
+    public static postApiDataAttributeInputTypesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfAttributeInputTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/attribute-input-types/getbyid',
+            url: '/api/data/attribute-input-types/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataAttributeInputTypesService {
      * @returns ApiResponseOfIReadOnlyListOfAttributeInputTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAttributeInputTypesGetbyids(
+    public static postApiDataAttributeInputTypesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAttributeInputTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/attribute-input-types/getbyids',
+            url: '/api/data/attribute-input-types/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataAttributeInputTypesService {
      * @returns ApiResponseOfIReadOnlyListOfAttributeInputTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAttributeInputTypesGetall(
+    public static postApiDataAttributeInputTypesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAttributeInputTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/attribute-input-types/getall',
+            url: '/api/data/attribute-input-types/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataAttributeInputTypesService {
      * @returns ApiResponseOfPagedResultOfAttributeInputTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAttributeInputTypesGetpaged(
+    public static postApiDataAttributeInputTypesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfAttributeInputTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/attribute-input-types/getpaged',
+            url: '/api/data/attribute-input-types/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -111,13 +111,13 @@ export class DataAttributeInputTypesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataAttributeInputTypesGetstatistics(
+    public static postApiDataAttributeInputTypesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/attribute-input-types/getstatistics',
+            url: '/api/data/attribute-input-types/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

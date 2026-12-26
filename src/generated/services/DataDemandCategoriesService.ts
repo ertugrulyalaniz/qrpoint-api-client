@@ -25,14 +25,14 @@ export class DataDemandCategoriesService {
      * @returns ApiResponseOfDemandCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataDemandcategoriesDeletedGetbyid(
+    public static postApiDataDemandCategoriesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfDemandCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demandcategories/deleted/getbyid',
+            url: '/api/data/demandCategories/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataDemandCategoriesService {
      * @returns ApiResponseOfIReadOnlyListOfDemandCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataDemandcategoriesDeletedGetall(
+    public static postApiDataDemandCategoriesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfDemandCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demandcategories/deleted/getall',
+            url: '/api/data/demandCategories/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataDemandCategoriesService {
      * @returns ApiResponseOfPagedResultOfDemandCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataDemandcategoriesDeletedGetpaged(
+    public static postApiDataDemandCategoriesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfDemandCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demandcategories/deleted/getpaged',
+            url: '/api/data/demandCategories/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -94,14 +94,14 @@ export class DataDemandCategoriesService {
      * @returns ApiResponseOfIdData OK
      * @throws ApiError
      */
-    public static postApiDataDemandcategoriesDeletedRestore(
+    public static postApiDataDemandCategoriesDeletedRestore(
         xClientId: string,
         requestBody: ApiCommandRequestOfIdDataAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIdData> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demandcategories/deleted/restore',
+            url: '/api/data/demandCategories/deleted/restore',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -117,14 +117,14 @@ export class DataDemandCategoriesService {
      * @returns ApiResponseOfIdData OK
      * @throws ApiError
      */
-    public static postApiDataDemandcategoriesDeletedDelete(
+    public static postApiDataDemandCategoriesDeletedDelete(
         xClientId: string,
         requestBody: ApiCommandRequestOfIdDataAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIdData> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demandcategories/deleted/delete',
+            url: '/api/data/demandCategories/deleted/delete',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -140,14 +140,14 @@ export class DataDemandCategoriesService {
      * @returns ApiResponseOfDemandCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataDemandcategoriesCreate(
+    public static postApiDataDemandCategoriesCreate(
         xClientId: string,
         requestBody: ApiCommandRequestOfDemandCategoryDtoAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfDemandCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demandcategories/create',
+            url: '/api/data/demandCategories/create',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -163,14 +163,14 @@ export class DataDemandCategoriesService {
      * @returns ApiResponseOfDemandCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataDemandcategoriesUpdate(
+    public static postApiDataDemandCategoriesUpdate(
         xClientId: string,
         requestBody: ApiCommandRequestOfDemandCategoryDtoAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfDemandCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demandcategories/update',
+            url: '/api/data/demandCategories/update',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -186,14 +186,14 @@ export class DataDemandCategoriesService {
      * @returns ApiResponseOfIdData OK
      * @throws ApiError
      */
-    public static postApiDataDemandcategoriesDelete(
+    public static postApiDataDemandCategoriesDelete(
         xClientId: string,
         requestBody: ApiCommandRequestOfIdDataAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIdData> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demandcategories/delete',
+            url: '/api/data/demandCategories/delete',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -209,14 +209,14 @@ export class DataDemandCategoriesService {
      * @returns ApiResponseOfIReadOnlyListOfDemandCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataDemandcategoriesBatch(
+    public static postApiDataDemandCategoriesBatch(
         xClientId: string,
         requestBody: ApiCommandRequestOfListOfDemandCategoryDtoAndBatchCommandOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfDemandCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demandcategories/batch',
+            url: '/api/data/demandCategories/batch',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -232,14 +232,14 @@ export class DataDemandCategoriesService {
      * @returns ApiResponseOfIReadOnlyListOfDemandCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataDemandcategoriesBulk(
+    public static postApiDataDemandCategoriesBulk(
         xClientId: string,
         requestBody: ApiCommandRequestOfListOfDemandCategoryDtoAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfDemandCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demandcategories/bulk',
+            url: '/api/data/demandCategories/bulk',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataDemandCategoriesService {
      * @returns ApiResponseOfDemandCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataDemandcategoriesGetbyid(
+    public static postApiDataDemandCategoriesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfDemandCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demandcategories/getbyid',
+            url: '/api/data/demandCategories/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataDemandCategoriesService {
      * @returns ApiResponseOfIReadOnlyListOfDemandCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataDemandcategoriesGetbyids(
+    public static postApiDataDemandCategoriesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfDemandCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demandcategories/getbyids',
+            url: '/api/data/demandCategories/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataDemandCategoriesService {
      * @returns ApiResponseOfIReadOnlyListOfDemandCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataDemandcategoriesGetall(
+    public static postApiDataDemandCategoriesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfDemandCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demandcategories/getall',
+            url: '/api/data/demandCategories/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataDemandCategoriesService {
      * @returns ApiResponseOfPagedResultOfDemandCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataDemandcategoriesGetpaged(
+    public static postApiDataDemandCategoriesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfDemandCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demandcategories/getpaged',
+            url: '/api/data/demandCategories/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataDemandCategoriesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataDemandcategoriesGetstatistics(
+    public static postApiDataDemandCategoriesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demandcategories/getstatistics',
+            url: '/api/data/demandCategories/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

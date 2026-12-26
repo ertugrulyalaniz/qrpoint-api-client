@@ -25,14 +25,14 @@ export class DataWorksService {
      * @returns ApiResponseOfWorkDto OK
      * @throws ApiError
      */
-    public static postApiDataWorksDeletedGetbyid(
+    public static postApiDataWorksDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfWorkDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/works/deleted/getbyid',
+            url: '/api/data/works/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataWorksService {
      * @returns ApiResponseOfIReadOnlyListOfWorkDto OK
      * @throws ApiError
      */
-    public static postApiDataWorksDeletedGetall(
+    public static postApiDataWorksDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfWorkDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/works/deleted/getall',
+            url: '/api/data/works/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataWorksService {
      * @returns ApiResponseOfPagedResultOfWorkDto OK
      * @throws ApiError
      */
-    public static postApiDataWorksDeletedGetpaged(
+    public static postApiDataWorksDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfWorkDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/works/deleted/getpaged',
+            url: '/api/data/works/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataWorksService {
      * @returns ApiResponseOfWorkDto OK
      * @throws ApiError
      */
-    public static postApiDataWorksGetbyid(
+    public static postApiDataWorksGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfWorkDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/works/getbyid',
+            url: '/api/data/works/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataWorksService {
      * @returns ApiResponseOfIReadOnlyListOfWorkDto OK
      * @throws ApiError
      */
-    public static postApiDataWorksGetbyids(
+    public static postApiDataWorksGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfWorkDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/works/getbyids',
+            url: '/api/data/works/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataWorksService {
      * @returns ApiResponseOfIReadOnlyListOfWorkDto OK
      * @throws ApiError
      */
-    public static postApiDataWorksGetall(
+    public static postApiDataWorksGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfWorkDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/works/getall',
+            url: '/api/data/works/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataWorksService {
      * @returns ApiResponseOfPagedResultOfWorkDto OK
      * @throws ApiError
      */
-    public static postApiDataWorksGetpaged(
+    public static postApiDataWorksGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfWorkDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/works/getpaged',
+            url: '/api/data/works/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataWorksService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataWorksGetstatistics(
+    public static postApiDataWorksGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/works/getstatistics',
+            url: '/api/data/works/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

@@ -5,7 +5,7 @@
 export type WorkflowActionOption = {
     workflowActionId: number | string;
     workflowActionName: string;
-    toStateId: number | string;
-    toStateName: string;
+    toStateId: number | string | null;
+    toStateName: string | null;
 };
 

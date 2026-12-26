@@ -25,14 +25,14 @@ export class DataCountriesService {
      * @returns ApiResponseOfCountryDto OK
      * @throws ApiError
      */
-    public static postApiDataCountriesDeletedGetbyid(
+    public static postApiDataCountriesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfCountryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/countries/deleted/getbyid',
+            url: '/api/data/countries/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataCountriesService {
      * @returns ApiResponseOfIReadOnlyListOfCountryDto OK
      * @throws ApiError
      */
-    public static postApiDataCountriesDeletedGetall(
+    public static postApiDataCountriesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfCountryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/countries/deleted/getall',
+            url: '/api/data/countries/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataCountriesService {
      * @returns ApiResponseOfPagedResultOfCountryDto OK
      * @throws ApiError
      */
-    public static postApiDataCountriesDeletedGetpaged(
+    public static postApiDataCountriesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfCountryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/countries/deleted/getpaged',
+            url: '/api/data/countries/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataCountriesService {
      * @returns ApiResponseOfCountryDto OK
      * @throws ApiError
      */
-    public static postApiDataCountriesGetbyid(
+    public static postApiDataCountriesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfCountryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/countries/getbyid',
+            url: '/api/data/countries/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataCountriesService {
      * @returns ApiResponseOfIReadOnlyListOfCountryDto OK
      * @throws ApiError
      */
-    public static postApiDataCountriesGetbyids(
+    public static postApiDataCountriesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfCountryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/countries/getbyids',
+            url: '/api/data/countries/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataCountriesService {
      * @returns ApiResponseOfIReadOnlyListOfCountryDto OK
      * @throws ApiError
      */
-    public static postApiDataCountriesGetall(
+    public static postApiDataCountriesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfCountryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/countries/getall',
+            url: '/api/data/countries/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataCountriesService {
      * @returns ApiResponseOfPagedResultOfCountryDto OK
      * @throws ApiError
      */
-    public static postApiDataCountriesGetpaged(
+    public static postApiDataCountriesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfCountryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/countries/getpaged',
+            url: '/api/data/countries/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataCountriesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataCountriesGetstatistics(
+    public static postApiDataCountriesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/countries/getstatistics',
+            url: '/api/data/countries/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

@@ -20,14 +20,14 @@ export class DataFaultCategoryAssetTypesService {
      * @returns ApiResponseOfFaultCategoryAssetTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultCategoryAssetTypesGetbyid(
+    public static postApiDataFaultCategoryAssetTypesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfFaultCategoryAssetTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/fault-category-asset-types/getbyid',
+            url: '/api/data/fault-category-asset-types/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataFaultCategoryAssetTypesService {
      * @returns ApiResponseOfIReadOnlyListOfFaultCategoryAssetTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultCategoryAssetTypesGetbyids(
+    public static postApiDataFaultCategoryAssetTypesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfFaultCategoryAssetTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/fault-category-asset-types/getbyids',
+            url: '/api/data/fault-category-asset-types/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataFaultCategoryAssetTypesService {
      * @returns ApiResponseOfIReadOnlyListOfFaultCategoryAssetTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultCategoryAssetTypesGetall(
+    public static postApiDataFaultCategoryAssetTypesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfFaultCategoryAssetTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/fault-category-asset-types/getall',
+            url: '/api/data/fault-category-asset-types/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataFaultCategoryAssetTypesService {
      * @returns ApiResponseOfPagedResultOfFaultCategoryAssetTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultCategoryAssetTypesGetpaged(
+    public static postApiDataFaultCategoryAssetTypesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfFaultCategoryAssetTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/fault-category-asset-types/getpaged',
+            url: '/api/data/fault-category-asset-types/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -111,13 +111,13 @@ export class DataFaultCategoryAssetTypesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultCategoryAssetTypesGetstatistics(
+    public static postApiDataFaultCategoryAssetTypesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/fault-category-asset-types/getstatistics',
+            url: '/api/data/fault-category-asset-types/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

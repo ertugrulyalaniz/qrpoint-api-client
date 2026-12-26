@@ -25,14 +25,14 @@ export class DataPointAllocationsService {
      * @returns ApiResponseOfPointAllocationDto OK
      * @throws ApiError
      */
-    public static postApiDataPointAllocationsDeletedGetbyid(
+    public static postApiDataPointAllocationsDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPointAllocationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/point-allocations/deleted/getbyid',
+            url: '/api/data/point-allocations/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataPointAllocationsService {
      * @returns ApiResponseOfIReadOnlyListOfPointAllocationDto OK
      * @throws ApiError
      */
-    public static postApiDataPointAllocationsDeletedGetall(
+    public static postApiDataPointAllocationsDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfPointAllocationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/point-allocations/deleted/getall',
+            url: '/api/data/point-allocations/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataPointAllocationsService {
      * @returns ApiResponseOfPagedResultOfPointAllocationDto OK
      * @throws ApiError
      */
-    public static postApiDataPointAllocationsDeletedGetpaged(
+    public static postApiDataPointAllocationsDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfPointAllocationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/point-allocations/deleted/getpaged',
+            url: '/api/data/point-allocations/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataPointAllocationsService {
      * @returns ApiResponseOfPointAllocationDto OK
      * @throws ApiError
      */
-    public static postApiDataPointAllocationsGetbyid(
+    public static postApiDataPointAllocationsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPointAllocationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/point-allocations/getbyid',
+            url: '/api/data/point-allocations/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataPointAllocationsService {
      * @returns ApiResponseOfIReadOnlyListOfPointAllocationDto OK
      * @throws ApiError
      */
-    public static postApiDataPointAllocationsGetbyids(
+    public static postApiDataPointAllocationsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfPointAllocationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/point-allocations/getbyids',
+            url: '/api/data/point-allocations/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataPointAllocationsService {
      * @returns ApiResponseOfIReadOnlyListOfPointAllocationDto OK
      * @throws ApiError
      */
-    public static postApiDataPointAllocationsGetall(
+    public static postApiDataPointAllocationsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfPointAllocationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/point-allocations/getall',
+            url: '/api/data/point-allocations/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataPointAllocationsService {
      * @returns ApiResponseOfPagedResultOfPointAllocationDto OK
      * @throws ApiError
      */
-    public static postApiDataPointAllocationsGetpaged(
+    public static postApiDataPointAllocationsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfPointAllocationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/point-allocations/getpaged',
+            url: '/api/data/point-allocations/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataPointAllocationsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataPointAllocationsGetstatistics(
+    public static postApiDataPointAllocationsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/point-allocations/getstatistics',
+            url: '/api/data/point-allocations/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

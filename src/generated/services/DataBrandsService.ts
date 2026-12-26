@@ -25,14 +25,14 @@ export class DataBrandsService {
      * @returns ApiResponseOfBrandDto OK
      * @throws ApiError
      */
-    public static postApiDataBrandsDeletedGetbyid(
+    public static postApiDataBrandsDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfBrandDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/brands/deleted/getbyid',
+            url: '/api/data/brands/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataBrandsService {
      * @returns ApiResponseOfIReadOnlyListOfBrandDto OK
      * @throws ApiError
      */
-    public static postApiDataBrandsDeletedGetall(
+    public static postApiDataBrandsDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfBrandDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/brands/deleted/getall',
+            url: '/api/data/brands/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataBrandsService {
      * @returns ApiResponseOfPagedResultOfBrandDto OK
      * @throws ApiError
      */
-    public static postApiDataBrandsDeletedGetpaged(
+    public static postApiDataBrandsDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfBrandDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/brands/deleted/getpaged',
+            url: '/api/data/brands/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataBrandsService {
      * @returns ApiResponseOfBrandDto OK
      * @throws ApiError
      */
-    public static postApiDataBrandsGetbyid(
+    public static postApiDataBrandsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfBrandDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/brands/getbyid',
+            url: '/api/data/brands/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataBrandsService {
      * @returns ApiResponseOfIReadOnlyListOfBrandDto OK
      * @throws ApiError
      */
-    public static postApiDataBrandsGetbyids(
+    public static postApiDataBrandsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfBrandDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/brands/getbyids',
+            url: '/api/data/brands/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataBrandsService {
      * @returns ApiResponseOfIReadOnlyListOfBrandDto OK
      * @throws ApiError
      */
-    public static postApiDataBrandsGetall(
+    public static postApiDataBrandsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfBrandDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/brands/getall',
+            url: '/api/data/brands/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataBrandsService {
      * @returns ApiResponseOfPagedResultOfBrandDto OK
      * @throws ApiError
      */
-    public static postApiDataBrandsGetpaged(
+    public static postApiDataBrandsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfBrandDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/brands/getpaged',
+            url: '/api/data/brands/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataBrandsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataBrandsGetstatistics(
+    public static postApiDataBrandsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/brands/getstatistics',
+            url: '/api/data/brands/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

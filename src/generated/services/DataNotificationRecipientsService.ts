@@ -140,14 +140,14 @@ export class DataNotificationRecipientsService {
      * @returns ApiResponseOfNotificationRecipientDto OK
      * @throws ApiError
      */
-    public static postApiDataNotificationRecipientsGetbyid(
+    public static postApiDataNotificationRecipientsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfNotificationRecipientDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/notification-recipients/getbyid',
+            url: '/api/data/notification-recipients/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -163,14 +163,14 @@ export class DataNotificationRecipientsService {
      * @returns ApiResponseOfIReadOnlyListOfNotificationRecipientDto OK
      * @throws ApiError
      */
-    public static postApiDataNotificationRecipientsGetbyids(
+    public static postApiDataNotificationRecipientsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfNotificationRecipientDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/notification-recipients/getbyids',
+            url: '/api/data/notification-recipients/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -186,14 +186,14 @@ export class DataNotificationRecipientsService {
      * @returns ApiResponseOfIReadOnlyListOfNotificationRecipientDto OK
      * @throws ApiError
      */
-    public static postApiDataNotificationRecipientsGetall(
+    public static postApiDataNotificationRecipientsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfNotificationRecipientDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/notification-recipients/getall',
+            url: '/api/data/notification-recipients/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -209,14 +209,14 @@ export class DataNotificationRecipientsService {
      * @returns ApiResponseOfPagedResultOfNotificationRecipientDto OK
      * @throws ApiError
      */
-    public static postApiDataNotificationRecipientsGetpaged(
+    public static postApiDataNotificationRecipientsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfNotificationRecipientDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/notification-recipients/getpaged',
+            url: '/api/data/notification-recipients/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -231,13 +231,13 @@ export class DataNotificationRecipientsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataNotificationRecipientsGetstatistics(
+    public static postApiDataNotificationRecipientsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/notification-recipients/getstatistics',
+            url: '/api/data/notification-recipients/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

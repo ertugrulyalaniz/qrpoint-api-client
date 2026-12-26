@@ -20,14 +20,14 @@ export class DataFaultCategoryAccountsService {
      * @returns ApiResponseOfFaultCategoryAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultCategoryAccountsGetbyid(
+    public static postApiDataFaultCategoryAccountsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfFaultCategoryAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/fault-category-accounts/getbyid',
+            url: '/api/data/fault-category-accounts/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataFaultCategoryAccountsService {
      * @returns ApiResponseOfIReadOnlyListOfFaultCategoryAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultCategoryAccountsGetbyids(
+    public static postApiDataFaultCategoryAccountsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfFaultCategoryAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/fault-category-accounts/getbyids',
+            url: '/api/data/fault-category-accounts/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataFaultCategoryAccountsService {
      * @returns ApiResponseOfIReadOnlyListOfFaultCategoryAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultCategoryAccountsGetall(
+    public static postApiDataFaultCategoryAccountsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfFaultCategoryAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/fault-category-accounts/getall',
+            url: '/api/data/fault-category-accounts/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataFaultCategoryAccountsService {
      * @returns ApiResponseOfPagedResultOfFaultCategoryAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultCategoryAccountsGetpaged(
+    public static postApiDataFaultCategoryAccountsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfFaultCategoryAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/fault-category-accounts/getpaged',
+            url: '/api/data/fault-category-accounts/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -111,13 +111,13 @@ export class DataFaultCategoryAccountsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultCategoryAccountsGetstatistics(
+    public static postApiDataFaultCategoryAccountsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/fault-category-accounts/getstatistics',
+            url: '/api/data/fault-category-accounts/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

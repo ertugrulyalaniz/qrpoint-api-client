@@ -25,14 +25,14 @@ export class DataRolesService {
      * @returns ApiResponseOfRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataRolesDeletedGetbyid(
+    public static postApiDataRolesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/roles/deleted/getbyid',
+            url: '/api/data/roles/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataRolesService {
      * @returns ApiResponseOfIReadOnlyListOfRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataRolesDeletedGetall(
+    public static postApiDataRolesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/roles/deleted/getall',
+            url: '/api/data/roles/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataRolesService {
      * @returns ApiResponseOfPagedResultOfRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataRolesDeletedGetpaged(
+    public static postApiDataRolesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/roles/deleted/getpaged',
+            url: '/api/data/roles/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataRolesService {
      * @returns ApiResponseOfRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataRolesGetbyid(
+    public static postApiDataRolesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/roles/getbyid',
+            url: '/api/data/roles/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataRolesService {
      * @returns ApiResponseOfIReadOnlyListOfRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataRolesGetbyids(
+    public static postApiDataRolesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/roles/getbyids',
+            url: '/api/data/roles/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataRolesService {
      * @returns ApiResponseOfIReadOnlyListOfRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataRolesGetall(
+    public static postApiDataRolesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/roles/getall',
+            url: '/api/data/roles/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataRolesService {
      * @returns ApiResponseOfPagedResultOfRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataRolesGetpaged(
+    public static postApiDataRolesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/roles/getpaged',
+            url: '/api/data/roles/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataRolesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataRolesGetstatistics(
+    public static postApiDataRolesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/roles/getstatistics',
+            url: '/api/data/roles/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

@@ -25,14 +25,14 @@ export class DataModulesService {
      * @returns ApiResponseOfModuleDto OK
      * @throws ApiError
      */
-    public static postApiDataModulesDeletedGetbyid(
+    public static postApiDataModulesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfModuleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/modules/deleted/getbyid',
+            url: '/api/data/modules/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataModulesService {
      * @returns ApiResponseOfIReadOnlyListOfModuleDto OK
      * @throws ApiError
      */
-    public static postApiDataModulesDeletedGetall(
+    public static postApiDataModulesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfModuleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/modules/deleted/getall',
+            url: '/api/data/modules/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataModulesService {
      * @returns ApiResponseOfPagedResultOfModuleDto OK
      * @throws ApiError
      */
-    public static postApiDataModulesDeletedGetpaged(
+    public static postApiDataModulesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfModuleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/modules/deleted/getpaged',
+            url: '/api/data/modules/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataModulesService {
      * @returns ApiResponseOfModuleDto OK
      * @throws ApiError
      */
-    public static postApiDataModulesGetbyid(
+    public static postApiDataModulesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfModuleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/modules/getbyid',
+            url: '/api/data/modules/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataModulesService {
      * @returns ApiResponseOfIReadOnlyListOfModuleDto OK
      * @throws ApiError
      */
-    public static postApiDataModulesGetbyids(
+    public static postApiDataModulesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfModuleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/modules/getbyids',
+            url: '/api/data/modules/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataModulesService {
      * @returns ApiResponseOfIReadOnlyListOfModuleDto OK
      * @throws ApiError
      */
-    public static postApiDataModulesGetall(
+    public static postApiDataModulesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfModuleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/modules/getall',
+            url: '/api/data/modules/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataModulesService {
      * @returns ApiResponseOfPagedResultOfModuleDto OK
      * @throws ApiError
      */
-    public static postApiDataModulesGetpaged(
+    public static postApiDataModulesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfModuleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/modules/getpaged',
+            url: '/api/data/modules/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataModulesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataModulesGetstatistics(
+    public static postApiDataModulesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/modules/getstatistics',
+            url: '/api/data/modules/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

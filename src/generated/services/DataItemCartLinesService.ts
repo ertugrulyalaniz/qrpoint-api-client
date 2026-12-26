@@ -25,14 +25,14 @@ export class DataItemCartLinesService {
      * @returns ApiResponseOfItemCartLineDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcartlinesDeletedGetbyid(
+    public static postApiDataItemCartLinesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfItemCartLineDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcartlines/deleted/getbyid',
+            url: '/api/data/itemCartLines/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataItemCartLinesService {
      * @returns ApiResponseOfIReadOnlyListOfItemCartLineDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcartlinesDeletedGetall(
+    public static postApiDataItemCartLinesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemCartLineDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcartlines/deleted/getall',
+            url: '/api/data/itemCartLines/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataItemCartLinesService {
      * @returns ApiResponseOfPagedResultOfItemCartLineDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcartlinesDeletedGetpaged(
+    public static postApiDataItemCartLinesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfItemCartLineDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcartlines/deleted/getpaged',
+            url: '/api/data/itemCartLines/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -94,14 +94,14 @@ export class DataItemCartLinesService {
      * @returns ApiResponseOfIdData OK
      * @throws ApiError
      */
-    public static postApiDataItemcartlinesDeletedRestore(
+    public static postApiDataItemCartLinesDeletedRestore(
         xClientId: string,
         requestBody: ApiCommandRequestOfIdDataAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIdData> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcartlines/deleted/restore',
+            url: '/api/data/itemCartLines/deleted/restore',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -117,14 +117,14 @@ export class DataItemCartLinesService {
      * @returns ApiResponseOfIdData OK
      * @throws ApiError
      */
-    public static postApiDataItemcartlinesDeletedDelete(
+    public static postApiDataItemCartLinesDeletedDelete(
         xClientId: string,
         requestBody: ApiCommandRequestOfIdDataAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIdData> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcartlines/deleted/delete',
+            url: '/api/data/itemCartLines/deleted/delete',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -140,14 +140,14 @@ export class DataItemCartLinesService {
      * @returns ApiResponseOfItemCartLineDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcartlinesCreate(
+    public static postApiDataItemCartLinesCreate(
         xClientId: string,
         requestBody: ApiCommandRequestOfItemCartLineDtoAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfItemCartLineDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcartlines/create',
+            url: '/api/data/itemCartLines/create',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -163,14 +163,14 @@ export class DataItemCartLinesService {
      * @returns ApiResponseOfItemCartLineDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcartlinesUpdate(
+    public static postApiDataItemCartLinesUpdate(
         xClientId: string,
         requestBody: ApiCommandRequestOfItemCartLineDtoAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfItemCartLineDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcartlines/update',
+            url: '/api/data/itemCartLines/update',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -186,14 +186,14 @@ export class DataItemCartLinesService {
      * @returns ApiResponseOfIdData OK
      * @throws ApiError
      */
-    public static postApiDataItemcartlinesDelete(
+    public static postApiDataItemCartLinesDelete(
         xClientId: string,
         requestBody: ApiCommandRequestOfIdDataAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIdData> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcartlines/delete',
+            url: '/api/data/itemCartLines/delete',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -209,14 +209,14 @@ export class DataItemCartLinesService {
      * @returns ApiResponseOfIReadOnlyListOfItemCartLineDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcartlinesBatch(
+    public static postApiDataItemCartLinesBatch(
         xClientId: string,
         requestBody: ApiCommandRequestOfListOfItemCartLineDtoAndBatchCommandOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemCartLineDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcartlines/batch',
+            url: '/api/data/itemCartLines/batch',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -232,14 +232,14 @@ export class DataItemCartLinesService {
      * @returns ApiResponseOfIReadOnlyListOfItemCartLineDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcartlinesBulk(
+    public static postApiDataItemCartLinesBulk(
         xClientId: string,
         requestBody: ApiCommandRequestOfListOfItemCartLineDtoAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemCartLineDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcartlines/bulk',
+            url: '/api/data/itemCartLines/bulk',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataItemCartLinesService {
      * @returns ApiResponseOfItemCartLineDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcartlinesGetbyid(
+    public static postApiDataItemCartLinesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfItemCartLineDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcartlines/getbyid',
+            url: '/api/data/itemCartLines/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataItemCartLinesService {
      * @returns ApiResponseOfIReadOnlyListOfItemCartLineDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcartlinesGetbyids(
+    public static postApiDataItemCartLinesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemCartLineDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcartlines/getbyids',
+            url: '/api/data/itemCartLines/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataItemCartLinesService {
      * @returns ApiResponseOfIReadOnlyListOfItemCartLineDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcartlinesGetall(
+    public static postApiDataItemCartLinesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemCartLineDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcartlines/getall',
+            url: '/api/data/itemCartLines/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataItemCartLinesService {
      * @returns ApiResponseOfPagedResultOfItemCartLineDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcartlinesGetpaged(
+    public static postApiDataItemCartLinesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfItemCartLineDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcartlines/getpaged',
+            url: '/api/data/itemCartLines/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataItemCartLinesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcartlinesGetstatistics(
+    public static postApiDataItemCartLinesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcartlines/getstatistics',
+            url: '/api/data/itemCartLines/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

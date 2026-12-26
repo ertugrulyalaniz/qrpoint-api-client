@@ -25,14 +25,14 @@ export class DataItemSalePricesService {
      * @returns ApiResponseOfItemSalePriceDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsalepricesDeletedGetbyid(
+    public static postApiDataItemSalePricesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfItemSalePriceDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemsaleprices/deleted/getbyid',
+            url: '/api/data/itemSalePrices/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataItemSalePricesService {
      * @returns ApiResponseOfIReadOnlyListOfItemSalePriceDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsalepricesDeletedGetall(
+    public static postApiDataItemSalePricesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemSalePriceDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemsaleprices/deleted/getall',
+            url: '/api/data/itemSalePrices/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataItemSalePricesService {
      * @returns ApiResponseOfPagedResultOfItemSalePriceDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsalepricesDeletedGetpaged(
+    public static postApiDataItemSalePricesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfItemSalePriceDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemsaleprices/deleted/getpaged',
+            url: '/api/data/itemSalePrices/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -94,14 +94,14 @@ export class DataItemSalePricesService {
      * @returns ApiResponseOfIdData OK
      * @throws ApiError
      */
-    public static postApiDataItemsalepricesDeletedRestore(
+    public static postApiDataItemSalePricesDeletedRestore(
         xClientId: string,
         requestBody: ApiCommandRequestOfIdDataAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIdData> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemsaleprices/deleted/restore',
+            url: '/api/data/itemSalePrices/deleted/restore',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -117,14 +117,14 @@ export class DataItemSalePricesService {
      * @returns ApiResponseOfIdData OK
      * @throws ApiError
      */
-    public static postApiDataItemsalepricesDeletedDelete(
+    public static postApiDataItemSalePricesDeletedDelete(
         xClientId: string,
         requestBody: ApiCommandRequestOfIdDataAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIdData> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemsaleprices/deleted/delete',
+            url: '/api/data/itemSalePrices/deleted/delete',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -140,14 +140,14 @@ export class DataItemSalePricesService {
      * @returns ApiResponseOfItemSalePriceDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsalepricesCreate(
+    public static postApiDataItemSalePricesCreate(
         xClientId: string,
         requestBody: ApiCommandRequestOfItemSalePriceDtoAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfItemSalePriceDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemsaleprices/create',
+            url: '/api/data/itemSalePrices/create',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -163,14 +163,14 @@ export class DataItemSalePricesService {
      * @returns ApiResponseOfItemSalePriceDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsalepricesUpdate(
+    public static postApiDataItemSalePricesUpdate(
         xClientId: string,
         requestBody: ApiCommandRequestOfItemSalePriceDtoAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfItemSalePriceDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemsaleprices/update',
+            url: '/api/data/itemSalePrices/update',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -186,14 +186,14 @@ export class DataItemSalePricesService {
      * @returns ApiResponseOfIdData OK
      * @throws ApiError
      */
-    public static postApiDataItemsalepricesDelete(
+    public static postApiDataItemSalePricesDelete(
         xClientId: string,
         requestBody: ApiCommandRequestOfIdDataAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIdData> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemsaleprices/delete',
+            url: '/api/data/itemSalePrices/delete',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -209,14 +209,14 @@ export class DataItemSalePricesService {
      * @returns ApiResponseOfIReadOnlyListOfItemSalePriceDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsalepricesBatch(
+    public static postApiDataItemSalePricesBatch(
         xClientId: string,
         requestBody: ApiCommandRequestOfListOfItemSalePriceDtoAndBatchCommandOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemSalePriceDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemsaleprices/batch',
+            url: '/api/data/itemSalePrices/batch',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -232,14 +232,14 @@ export class DataItemSalePricesService {
      * @returns ApiResponseOfIReadOnlyListOfItemSalePriceDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsalepricesBulk(
+    public static postApiDataItemSalePricesBulk(
         xClientId: string,
         requestBody: ApiCommandRequestOfListOfItemSalePriceDtoAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemSalePriceDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemsaleprices/bulk',
+            url: '/api/data/itemSalePrices/bulk',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataItemSalePricesService {
      * @returns ApiResponseOfItemSalePriceDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsalepricesGetbyid(
+    public static postApiDataItemSalePricesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfItemSalePriceDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemsaleprices/getbyid',
+            url: '/api/data/itemSalePrices/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataItemSalePricesService {
      * @returns ApiResponseOfIReadOnlyListOfItemSalePriceDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsalepricesGetbyids(
+    public static postApiDataItemSalePricesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemSalePriceDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemsaleprices/getbyids',
+            url: '/api/data/itemSalePrices/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataItemSalePricesService {
      * @returns ApiResponseOfIReadOnlyListOfItemSalePriceDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsalepricesGetall(
+    public static postApiDataItemSalePricesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemSalePriceDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemsaleprices/getall',
+            url: '/api/data/itemSalePrices/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataItemSalePricesService {
      * @returns ApiResponseOfPagedResultOfItemSalePriceDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsalepricesGetpaged(
+    public static postApiDataItemSalePricesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfItemSalePriceDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemsaleprices/getpaged',
+            url: '/api/data/itemSalePrices/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataItemSalePricesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsalepricesGetstatistics(
+    public static postApiDataItemSalePricesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemsaleprices/getstatistics',
+            url: '/api/data/itemSalePrices/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

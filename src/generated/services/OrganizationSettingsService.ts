@@ -17,7 +17,7 @@ export class OrganizationSettingsService {
      * @returns ApiResponseOfUploadFileResult OK
      * @throws ApiError
      */
-    public static postApiOrganizationSettingsSavesettings(
+    public static postApiOrganizationSettingsSaveSettings(
         xClientId: string,
         xTenantId: string,
         requestBody: ApiCommandRequestOfJsonElement,
@@ -25,7 +25,7 @@ export class OrganizationSettingsService {
     ): CancelablePromise<ApiResponseOfUploadFileResult> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/organization-settings/savesettings',
+            url: '/api/organization-settings/saveSettings',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -46,14 +46,14 @@ export class OrganizationSettingsService {
      * @returns ApiResponseOfJsonElement OK
      * @throws ApiError
      */
-    public static getApiOrganizationSettingsGetsettings(
+    public static getApiOrganizationSettingsGetSettings(
         xClientId: string,
         xTenantId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfJsonElement> {
         return __request(OpenAPI, {
             method: 'GET',
-            url: '/api/organization-settings/getsettings',
+            url: '/api/organization-settings/getSettings',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

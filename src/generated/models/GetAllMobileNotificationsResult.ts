@@ -2,8 +2,8 @@
 /* istanbul ignore file */
 /* tslint:disable */
 /* eslint-disable */
-import type { NotificationDto } from './NotificationDto';
+import type { MobileNotificationDto } from './MobileNotificationDto';
 export type GetAllMobileNotificationsResult = {
-    notifications: Array<NotificationDto>;
+    notifications: Array<MobileNotificationDto>;
 };
 

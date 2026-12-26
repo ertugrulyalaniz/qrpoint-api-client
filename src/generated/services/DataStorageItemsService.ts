@@ -20,14 +20,14 @@ export class DataStorageItemsService {
      * @returns ApiResponseOfStorageItemDto OK
      * @throws ApiError
      */
-    public static postApiDataStorageItemsDeletedGetbyid(
+    public static postApiDataStorageItemsDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfStorageItemDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/storage-items/deleted/getbyid',
+            url: '/api/data/storage-items/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataStorageItemsService {
      * @returns ApiResponseOfIReadOnlyListOfStorageItemDto OK
      * @throws ApiError
      */
-    public static postApiDataStorageItemsDeletedGetall(
+    public static postApiDataStorageItemsDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfStorageItemDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/storage-items/deleted/getall',
+            url: '/api/data/storage-items/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataStorageItemsService {
      * @returns ApiResponseOfPagedResultOfStorageItemDto OK
      * @throws ApiError
      */
-    public static postApiDataStorageItemsDeletedGetpaged(
+    public static postApiDataStorageItemsDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfStorageItemDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/storage-items/deleted/getpaged',
+            url: '/api/data/storage-items/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataStorageItemsService {
      * @returns ApiResponseOfStorageItemDto OK
      * @throws ApiError
      */
-    public static postApiDataStorageItemsGetbyid(
+    public static postApiDataStorageItemsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfStorageItemDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/storage-items/getbyid',
+            url: '/api/data/storage-items/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -112,14 +112,14 @@ export class DataStorageItemsService {
      * @returns ApiResponseOfIReadOnlyListOfStorageItemDto OK
      * @throws ApiError
      */
-    public static postApiDataStorageItemsGetbyids(
+    public static postApiDataStorageItemsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfStorageItemDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/storage-items/getbyids',
+            url: '/api/data/storage-items/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -135,14 +135,14 @@ export class DataStorageItemsService {
      * @returns ApiResponseOfIReadOnlyListOfStorageItemDto OK
      * @throws ApiError
      */
-    public static postApiDataStorageItemsGetall(
+    public static postApiDataStorageItemsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfStorageItemDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/storage-items/getall',
+            url: '/api/data/storage-items/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -158,14 +158,14 @@ export class DataStorageItemsService {
      * @returns ApiResponseOfPagedResultOfStorageItemDto OK
      * @throws ApiError
      */
-    public static postApiDataStorageItemsGetpaged(
+    public static postApiDataStorageItemsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfStorageItemDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/storage-items/getpaged',
+            url: '/api/data/storage-items/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -180,13 +180,13 @@ export class DataStorageItemsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataStorageItemsGetstatistics(
+    public static postApiDataStorageItemsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/storage-items/getstatistics',
+            url: '/api/data/storage-items/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

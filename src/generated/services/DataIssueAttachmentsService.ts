@@ -25,14 +25,14 @@ export class DataIssueAttachmentsService {
      * @returns ApiResponseOfIssueAttachmentDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueAttachmentsDeletedGetbyid(
+    public static postApiDataIssueAttachmentsDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIssueAttachmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-attachments/deleted/getbyid',
+            url: '/api/data/issue-attachments/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataIssueAttachmentsService {
      * @returns ApiResponseOfIReadOnlyListOfIssueAttachmentDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueAttachmentsDeletedGetall(
+    public static postApiDataIssueAttachmentsDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueAttachmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-attachments/deleted/getall',
+            url: '/api/data/issue-attachments/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataIssueAttachmentsService {
      * @returns ApiResponseOfPagedResultOfIssueAttachmentDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueAttachmentsDeletedGetpaged(
+    public static postApiDataIssueAttachmentsDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfIssueAttachmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-attachments/deleted/getpaged',
+            url: '/api/data/issue-attachments/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataIssueAttachmentsService {
      * @returns ApiResponseOfIssueAttachmentDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueAttachmentsGetbyid(
+    public static postApiDataIssueAttachmentsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIssueAttachmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-attachments/getbyid',
+            url: '/api/data/issue-attachments/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataIssueAttachmentsService {
      * @returns ApiResponseOfIReadOnlyListOfIssueAttachmentDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueAttachmentsGetbyids(
+    public static postApiDataIssueAttachmentsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueAttachmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-attachments/getbyids',
+            url: '/api/data/issue-attachments/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataIssueAttachmentsService {
      * @returns ApiResponseOfIReadOnlyListOfIssueAttachmentDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueAttachmentsGetall(
+    public static postApiDataIssueAttachmentsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueAttachmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-attachments/getall',
+            url: '/api/data/issue-attachments/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataIssueAttachmentsService {
      * @returns ApiResponseOfPagedResultOfIssueAttachmentDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueAttachmentsGetpaged(
+    public static postApiDataIssueAttachmentsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfIssueAttachmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-attachments/getpaged',
+            url: '/api/data/issue-attachments/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataIssueAttachmentsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueAttachmentsGetstatistics(
+    public static postApiDataIssueAttachmentsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-attachments/getstatistics',
+            url: '/api/data/issue-attachments/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

@@ -25,14 +25,14 @@ export class DataNavigationsService {
      * @returns ApiResponseOfNavigationDto OK
      * @throws ApiError
      */
-    public static postApiDataNavigationsDeletedGetbyid(
+    public static postApiDataNavigationsDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfNavigationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/navigations/deleted/getbyid',
+            url: '/api/data/navigations/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataNavigationsService {
      * @returns ApiResponseOfIReadOnlyListOfNavigationDto OK
      * @throws ApiError
      */
-    public static postApiDataNavigationsDeletedGetall(
+    public static postApiDataNavigationsDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfNavigationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/navigations/deleted/getall',
+            url: '/api/data/navigations/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataNavigationsService {
      * @returns ApiResponseOfPagedResultOfNavigationDto OK
      * @throws ApiError
      */
-    public static postApiDataNavigationsDeletedGetpaged(
+    public static postApiDataNavigationsDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfNavigationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/navigations/deleted/getpaged',
+            url: '/api/data/navigations/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataNavigationsService {
      * @returns ApiResponseOfNavigationDto OK
      * @throws ApiError
      */
-    public static postApiDataNavigationsGetbyid(
+    public static postApiDataNavigationsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfNavigationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/navigations/getbyid',
+            url: '/api/data/navigations/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataNavigationsService {
      * @returns ApiResponseOfIReadOnlyListOfNavigationDto OK
      * @throws ApiError
      */
-    public static postApiDataNavigationsGetbyids(
+    public static postApiDataNavigationsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfNavigationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/navigations/getbyids',
+            url: '/api/data/navigations/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataNavigationsService {
      * @returns ApiResponseOfIReadOnlyListOfNavigationDto OK
      * @throws ApiError
      */
-    public static postApiDataNavigationsGetall(
+    public static postApiDataNavigationsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfNavigationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/navigations/getall',
+            url: '/api/data/navigations/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataNavigationsService {
      * @returns ApiResponseOfPagedResultOfNavigationDto OK
      * @throws ApiError
      */
-    public static postApiDataNavigationsGetpaged(
+    public static postApiDataNavigationsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfNavigationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/navigations/getpaged',
+            url: '/api/data/navigations/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataNavigationsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataNavigationsGetstatistics(
+    public static postApiDataNavigationsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/navigations/getstatistics',
+            url: '/api/data/navigations/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

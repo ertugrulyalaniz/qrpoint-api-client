@@ -25,14 +25,14 @@ export class DataFaultCategoriesService {
      * @returns ApiResponseOfFaultCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultcategoriesDeletedGetbyid(
+    public static postApiDataFaultCategoriesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfFaultCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faultcategories/deleted/getbyid',
+            url: '/api/data/faultCategories/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataFaultCategoriesService {
      * @returns ApiResponseOfIReadOnlyListOfFaultCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultcategoriesDeletedGetall(
+    public static postApiDataFaultCategoriesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfFaultCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faultcategories/deleted/getall',
+            url: '/api/data/faultCategories/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataFaultCategoriesService {
      * @returns ApiResponseOfPagedResultOfFaultCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultcategoriesDeletedGetpaged(
+    public static postApiDataFaultCategoriesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfFaultCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faultcategories/deleted/getpaged',
+            url: '/api/data/faultCategories/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -94,14 +94,14 @@ export class DataFaultCategoriesService {
      * @returns ApiResponseOfIdData OK
      * @throws ApiError
      */
-    public static postApiDataFaultcategoriesDeletedRestore(
+    public static postApiDataFaultCategoriesDeletedRestore(
         xClientId: string,
         requestBody: ApiCommandRequestOfIdDataAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIdData> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faultcategories/deleted/restore',
+            url: '/api/data/faultCategories/deleted/restore',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -117,14 +117,14 @@ export class DataFaultCategoriesService {
      * @returns ApiResponseOfIdData OK
      * @throws ApiError
      */
-    public static postApiDataFaultcategoriesDeletedDelete(
+    public static postApiDataFaultCategoriesDeletedDelete(
         xClientId: string,
         requestBody: ApiCommandRequestOfIdDataAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIdData> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faultcategories/deleted/delete',
+            url: '/api/data/faultCategories/deleted/delete',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -140,14 +140,14 @@ export class DataFaultCategoriesService {
      * @returns ApiResponseOfFaultCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultcategoriesCreate(
+    public static postApiDataFaultCategoriesCreate(
         xClientId: string,
         requestBody: ApiCommandRequestOfFaultCategoryDtoAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfFaultCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faultcategories/create',
+            url: '/api/data/faultCategories/create',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -163,14 +163,14 @@ export class DataFaultCategoriesService {
      * @returns ApiResponseOfFaultCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultcategoriesUpdate(
+    public static postApiDataFaultCategoriesUpdate(
         xClientId: string,
         requestBody: ApiCommandRequestOfFaultCategoryDtoAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfFaultCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faultcategories/update',
+            url: '/api/data/faultCategories/update',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -186,14 +186,14 @@ export class DataFaultCategoriesService {
      * @returns ApiResponseOfIdData OK
      * @throws ApiError
      */
-    public static postApiDataFaultcategoriesDelete(
+    public static postApiDataFaultCategoriesDelete(
         xClientId: string,
         requestBody: ApiCommandRequestOfIdDataAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIdData> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faultcategories/delete',
+            url: '/api/data/faultCategories/delete',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -209,14 +209,14 @@ export class DataFaultCategoriesService {
      * @returns ApiResponseOfIReadOnlyListOfFaultCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultcategoriesBatch(
+    public static postApiDataFaultCategoriesBatch(
         xClientId: string,
         requestBody: ApiCommandRequestOfListOfFaultCategoryDtoAndBatchCommandOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfFaultCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faultcategories/batch',
+            url: '/api/data/faultCategories/batch',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -232,14 +232,14 @@ export class DataFaultCategoriesService {
      * @returns ApiResponseOfIReadOnlyListOfFaultCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultcategoriesBulk(
+    public static postApiDataFaultCategoriesBulk(
         xClientId: string,
         requestBody: ApiCommandRequestOfListOfFaultCategoryDtoAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfFaultCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faultcategories/bulk',
+            url: '/api/data/faultCategories/bulk',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataFaultCategoriesService {
      * @returns ApiResponseOfFaultCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultcategoriesGetbyid(
+    public static postApiDataFaultCategoriesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfFaultCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faultcategories/getbyid',
+            url: '/api/data/faultCategories/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataFaultCategoriesService {
      * @returns ApiResponseOfIReadOnlyListOfFaultCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultcategoriesGetbyids(
+    public static postApiDataFaultCategoriesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfFaultCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faultcategories/getbyids',
+            url: '/api/data/faultCategories/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataFaultCategoriesService {
      * @returns ApiResponseOfIReadOnlyListOfFaultCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultcategoriesGetall(
+    public static postApiDataFaultCategoriesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfFaultCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faultcategories/getall',
+            url: '/api/data/faultCategories/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataFaultCategoriesService {
      * @returns ApiResponseOfPagedResultOfFaultCategoryDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultcategoriesGetpaged(
+    public static postApiDataFaultCategoriesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfFaultCategoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faultcategories/getpaged',
+            url: '/api/data/faultCategories/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataFaultCategoriesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultcategoriesGetstatistics(
+    public static postApiDataFaultCategoriesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faultcategories/getstatistics',
+            url: '/api/data/faultCategories/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

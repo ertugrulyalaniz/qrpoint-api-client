@@ -25,14 +25,14 @@ export class DataFaultsService {
      * @returns ApiResponseOfFaultDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultsDeletedGetbyid(
+    public static postApiDataFaultsDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfFaultDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faults/deleted/getbyid',
+            url: '/api/data/faults/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataFaultsService {
      * @returns ApiResponseOfIReadOnlyListOfFaultDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultsDeletedGetall(
+    public static postApiDataFaultsDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfFaultDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faults/deleted/getall',
+            url: '/api/data/faults/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataFaultsService {
      * @returns ApiResponseOfPagedResultOfFaultDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultsDeletedGetpaged(
+    public static postApiDataFaultsDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfFaultDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faults/deleted/getpaged',
+            url: '/api/data/faults/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataFaultsService {
      * @returns ApiResponseOfFaultDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultsGetbyid(
+    public static postApiDataFaultsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfFaultDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faults/getbyid',
+            url: '/api/data/faults/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataFaultsService {
      * @returns ApiResponseOfIReadOnlyListOfFaultDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultsGetbyids(
+    public static postApiDataFaultsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfFaultDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faults/getbyids',
+            url: '/api/data/faults/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataFaultsService {
      * @returns ApiResponseOfIReadOnlyListOfFaultDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultsGetall(
+    public static postApiDataFaultsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfFaultDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faults/getall',
+            url: '/api/data/faults/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataFaultsService {
      * @returns ApiResponseOfPagedResultOfFaultDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultsGetpaged(
+    public static postApiDataFaultsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfFaultDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faults/getpaged',
+            url: '/api/data/faults/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataFaultsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultsGetstatistics(
+    public static postApiDataFaultsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/faults/getstatistics',
+            url: '/api/data/faults/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

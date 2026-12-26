@@ -20,14 +20,14 @@ export class DataMailOutboxService {
      * @returns ApiResponseOfMailOutboxDto OK
      * @throws ApiError
      */
-    public static postApiDataMailOutboxDeletedGetbyid(
+    public static postApiDataMailOutboxDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfMailOutboxDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/mail-outbox/deleted/getbyid',
+            url: '/api/data/mail-outbox/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataMailOutboxService {
      * @returns ApiResponseOfIReadOnlyListOfMailOutboxDto OK
      * @throws ApiError
      */
-    public static postApiDataMailOutboxDeletedGetall(
+    public static postApiDataMailOutboxDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfMailOutboxDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/mail-outbox/deleted/getall',
+            url: '/api/data/mail-outbox/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataMailOutboxService {
      * @returns ApiResponseOfPagedResultOfMailOutboxDto OK
      * @throws ApiError
      */
-    public static postApiDataMailOutboxDeletedGetpaged(
+    public static postApiDataMailOutboxDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfMailOutboxDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/mail-outbox/deleted/getpaged',
+            url: '/api/data/mail-outbox/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataMailOutboxService {
      * @returns ApiResponseOfMailOutboxDto OK
      * @throws ApiError
      */
-    public static postApiDataMailOutboxGetbyid(
+    public static postApiDataMailOutboxGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfMailOutboxDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/mail-outbox/getbyid',
+            url: '/api/data/mail-outbox/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -112,14 +112,14 @@ export class DataMailOutboxService {
      * @returns ApiResponseOfIReadOnlyListOfMailOutboxDto OK
      * @throws ApiError
      */
-    public static postApiDataMailOutboxGetbyids(
+    public static postApiDataMailOutboxGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfMailOutboxDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/mail-outbox/getbyids',
+            url: '/api/data/mail-outbox/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -135,14 +135,14 @@ export class DataMailOutboxService {
      * @returns ApiResponseOfIReadOnlyListOfMailOutboxDto OK
      * @throws ApiError
      */
-    public static postApiDataMailOutboxGetall(
+    public static postApiDataMailOutboxGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfMailOutboxDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/mail-outbox/getall',
+            url: '/api/data/mail-outbox/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -158,14 +158,14 @@ export class DataMailOutboxService {
      * @returns ApiResponseOfPagedResultOfMailOutboxDto OK
      * @throws ApiError
      */
-    public static postApiDataMailOutboxGetpaged(
+    public static postApiDataMailOutboxGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfMailOutboxDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/mail-outbox/getpaged',
+            url: '/api/data/mail-outbox/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -180,13 +180,13 @@ export class DataMailOutboxService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataMailOutboxGetstatistics(
+    public static postApiDataMailOutboxGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/mail-outbox/getstatistics',
+            url: '/api/data/mail-outbox/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

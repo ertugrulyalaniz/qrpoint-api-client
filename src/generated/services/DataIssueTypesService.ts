@@ -25,14 +25,14 @@ export class DataIssueTypesService {
      * @returns ApiResponseOfIssueTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTypesDeletedGetbyid(
+    public static postApiDataIssueTypesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIssueTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-types/deleted/getbyid',
+            url: '/api/data/issue-types/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataIssueTypesService {
      * @returns ApiResponseOfIReadOnlyListOfIssueTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTypesDeletedGetall(
+    public static postApiDataIssueTypesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-types/deleted/getall',
+            url: '/api/data/issue-types/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataIssueTypesService {
      * @returns ApiResponseOfPagedResultOfIssueTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTypesDeletedGetpaged(
+    public static postApiDataIssueTypesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfIssueTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-types/deleted/getpaged',
+            url: '/api/data/issue-types/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataIssueTypesService {
      * @returns ApiResponseOfIssueTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTypesGetbyid(
+    public static postApiDataIssueTypesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIssueTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-types/getbyid',
+            url: '/api/data/issue-types/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataIssueTypesService {
      * @returns ApiResponseOfIReadOnlyListOfIssueTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTypesGetbyids(
+    public static postApiDataIssueTypesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-types/getbyids',
+            url: '/api/data/issue-types/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataIssueTypesService {
      * @returns ApiResponseOfIReadOnlyListOfIssueTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTypesGetall(
+    public static postApiDataIssueTypesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-types/getall',
+            url: '/api/data/issue-types/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataIssueTypesService {
      * @returns ApiResponseOfPagedResultOfIssueTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTypesGetpaged(
+    public static postApiDataIssueTypesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfIssueTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-types/getpaged',
+            url: '/api/data/issue-types/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataIssueTypesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTypesGetstatistics(
+    public static postApiDataIssueTypesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-types/getstatistics',
+            url: '/api/data/issue-types/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

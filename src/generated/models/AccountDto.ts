@@ -14,5 +14,6 @@ export type AccountDto = {
     isAdmin?: boolean;
     isEnabled?: boolean;
     description?: string | null;
+    pictureGuid?: string | null;
 };
 

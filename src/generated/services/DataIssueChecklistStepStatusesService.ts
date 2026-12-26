@@ -20,14 +20,14 @@ export class DataIssueChecklistStepStatusesService {
      * @returns ApiResponseOfIssueChecklistStepStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueChecklistStepStatusDeletedGetbyid(
+    public static postApiDataIssueChecklistStepStatusDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIssueChecklistStepStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-checklist-step-status/deleted/getbyid',
+            url: '/api/data/issue-checklist-step-status/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataIssueChecklistStepStatusesService {
      * @returns ApiResponseOfIReadOnlyListOfIssueChecklistStepStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueChecklistStepStatusDeletedGetall(
+    public static postApiDataIssueChecklistStepStatusDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueChecklistStepStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-checklist-step-status/deleted/getall',
+            url: '/api/data/issue-checklist-step-status/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataIssueChecklistStepStatusesService {
      * @returns ApiResponseOfPagedResultOfIssueChecklistStepStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueChecklistStepStatusDeletedGetpaged(
+    public static postApiDataIssueChecklistStepStatusDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfIssueChecklistStepStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-checklist-step-status/deleted/getpaged',
+            url: '/api/data/issue-checklist-step-status/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataIssueChecklistStepStatusesService {
      * @returns ApiResponseOfIssueChecklistStepStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueChecklistStepStatusGetbyid(
+    public static postApiDataIssueChecklistStepStatusGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIssueChecklistStepStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-checklist-step-status/getbyid',
+            url: '/api/data/issue-checklist-step-status/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -112,14 +112,14 @@ export class DataIssueChecklistStepStatusesService {
      * @returns ApiResponseOfIReadOnlyListOfIssueChecklistStepStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueChecklistStepStatusGetbyids(
+    public static postApiDataIssueChecklistStepStatusGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueChecklistStepStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-checklist-step-status/getbyids',
+            url: '/api/data/issue-checklist-step-status/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -135,14 +135,14 @@ export class DataIssueChecklistStepStatusesService {
      * @returns ApiResponseOfIReadOnlyListOfIssueChecklistStepStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueChecklistStepStatusGetall(
+    public static postApiDataIssueChecklistStepStatusGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueChecklistStepStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-checklist-step-status/getall',
+            url: '/api/data/issue-checklist-step-status/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -158,14 +158,14 @@ export class DataIssueChecklistStepStatusesService {
      * @returns ApiResponseOfPagedResultOfIssueChecklistStepStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueChecklistStepStatusGetpaged(
+    public static postApiDataIssueChecklistStepStatusGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfIssueChecklistStepStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-checklist-step-status/getpaged',
+            url: '/api/data/issue-checklist-step-status/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -180,13 +180,13 @@ export class DataIssueChecklistStepStatusesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueChecklistStepStatusGetstatistics(
+    public static postApiDataIssueChecklistStepStatusGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-checklist-step-status/getstatistics',
+            url: '/api/data/issue-checklist-step-status/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

@@ -25,14 +25,14 @@ export class DataOrganizationsService {
      * @returns ApiResponseOfOrganizationDto OK
      * @throws ApiError
      */
-    public static postApiDataOrganizationsDeletedGetbyid(
+    public static postApiDataOrganizationsDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfOrganizationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/organizations/deleted/getbyid',
+            url: '/api/data/organizations/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataOrganizationsService {
      * @returns ApiResponseOfIReadOnlyListOfOrganizationDto OK
      * @throws ApiError
      */
-    public static postApiDataOrganizationsDeletedGetall(
+    public static postApiDataOrganizationsDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfOrganizationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/organizations/deleted/getall',
+            url: '/api/data/organizations/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataOrganizationsService {
      * @returns ApiResponseOfPagedResultOfOrganizationDto OK
      * @throws ApiError
      */
-    public static postApiDataOrganizationsDeletedGetpaged(
+    public static postApiDataOrganizationsDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfOrganizationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/organizations/deleted/getpaged',
+            url: '/api/data/organizations/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataOrganizationsService {
      * @returns ApiResponseOfOrganizationDto OK
      * @throws ApiError
      */
-    public static postApiDataOrganizationsGetbyid(
+    public static postApiDataOrganizationsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfOrganizationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/organizations/getbyid',
+            url: '/api/data/organizations/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataOrganizationsService {
      * @returns ApiResponseOfIReadOnlyListOfOrganizationDto OK
      * @throws ApiError
      */
-    public static postApiDataOrganizationsGetbyids(
+    public static postApiDataOrganizationsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfOrganizationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/organizations/getbyids',
+            url: '/api/data/organizations/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataOrganizationsService {
      * @returns ApiResponseOfIReadOnlyListOfOrganizationDto OK
      * @throws ApiError
      */
-    public static postApiDataOrganizationsGetall(
+    public static postApiDataOrganizationsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfOrganizationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/organizations/getall',
+            url: '/api/data/organizations/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataOrganizationsService {
      * @returns ApiResponseOfPagedResultOfOrganizationDto OK
      * @throws ApiError
      */
-    public static postApiDataOrganizationsGetpaged(
+    public static postApiDataOrganizationsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfOrganizationDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/organizations/getpaged',
+            url: '/api/data/organizations/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataOrganizationsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataOrganizationsGetstatistics(
+    public static postApiDataOrganizationsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/organizations/getstatistics',
+            url: '/api/data/organizations/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

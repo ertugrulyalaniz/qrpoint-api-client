@@ -20,14 +20,14 @@ export class DataSmsOutboxService {
      * @returns ApiResponseOfSmsOutboxDto OK
      * @throws ApiError
      */
-    public static postApiDataSmsOutboxDeletedGetbyid(
+    public static postApiDataSmsOutboxDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfSmsOutboxDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/sms-outbox/deleted/getbyid',
+            url: '/api/data/sms-outbox/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataSmsOutboxService {
      * @returns ApiResponseOfIReadOnlyListOfSmsOutboxDto OK
      * @throws ApiError
      */
-    public static postApiDataSmsOutboxDeletedGetall(
+    public static postApiDataSmsOutboxDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfSmsOutboxDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/sms-outbox/deleted/getall',
+            url: '/api/data/sms-outbox/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataSmsOutboxService {
      * @returns ApiResponseOfPagedResultOfSmsOutboxDto OK
      * @throws ApiError
      */
-    public static postApiDataSmsOutboxDeletedGetpaged(
+    public static postApiDataSmsOutboxDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfSmsOutboxDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/sms-outbox/deleted/getpaged',
+            url: '/api/data/sms-outbox/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataSmsOutboxService {
      * @returns ApiResponseOfSmsOutboxDto OK
      * @throws ApiError
      */
-    public static postApiDataSmsOutboxGetbyid(
+    public static postApiDataSmsOutboxGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfSmsOutboxDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/sms-outbox/getbyid',
+            url: '/api/data/sms-outbox/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -112,14 +112,14 @@ export class DataSmsOutboxService {
      * @returns ApiResponseOfIReadOnlyListOfSmsOutboxDto OK
      * @throws ApiError
      */
-    public static postApiDataSmsOutboxGetbyids(
+    public static postApiDataSmsOutboxGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfSmsOutboxDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/sms-outbox/getbyids',
+            url: '/api/data/sms-outbox/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -135,14 +135,14 @@ export class DataSmsOutboxService {
      * @returns ApiResponseOfIReadOnlyListOfSmsOutboxDto OK
      * @throws ApiError
      */
-    public static postApiDataSmsOutboxGetall(
+    public static postApiDataSmsOutboxGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfSmsOutboxDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/sms-outbox/getall',
+            url: '/api/data/sms-outbox/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -158,14 +158,14 @@ export class DataSmsOutboxService {
      * @returns ApiResponseOfPagedResultOfSmsOutboxDto OK
      * @throws ApiError
      */
-    public static postApiDataSmsOutboxGetpaged(
+    public static postApiDataSmsOutboxGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfSmsOutboxDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/sms-outbox/getpaged',
+            url: '/api/data/sms-outbox/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -180,13 +180,13 @@ export class DataSmsOutboxService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataSmsOutboxGetstatistics(
+    public static postApiDataSmsOutboxGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/sms-outbox/getstatistics',
+            url: '/api/data/sms-outbox/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

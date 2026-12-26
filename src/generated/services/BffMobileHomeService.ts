@@ -13,14 +13,14 @@ export class BffMobileHomeService {
      * @returns string OK
      * @throws ApiError
      */
-    public static postApiBffMobileHomeGetall(
+    public static postApiBffMobileHomeGetAll(
         xClientId: string,
         xTenantId: string,
         acceptLanguage?: string,
     ): CancelablePromise<string> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/bff/mobile/home/getall',
+            url: '/api/bff/mobile/home/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

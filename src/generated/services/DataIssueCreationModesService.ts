@@ -20,14 +20,14 @@ export class DataIssueCreationModesService {
      * @returns ApiResponseOfIssueCreationModeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueCreationModesDeletedGetbyid(
+    public static postApiDataIssueCreationModesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIssueCreationModeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-creation-modes/deleted/getbyid',
+            url: '/api/data/issue-creation-modes/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataIssueCreationModesService {
      * @returns ApiResponseOfIReadOnlyListOfIssueCreationModeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueCreationModesDeletedGetall(
+    public static postApiDataIssueCreationModesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueCreationModeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-creation-modes/deleted/getall',
+            url: '/api/data/issue-creation-modes/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataIssueCreationModesService {
      * @returns ApiResponseOfPagedResultOfIssueCreationModeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueCreationModesDeletedGetpaged(
+    public static postApiDataIssueCreationModesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfIssueCreationModeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-creation-modes/deleted/getpaged',
+            url: '/api/data/issue-creation-modes/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataIssueCreationModesService {
      * @returns ApiResponseOfIssueCreationModeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueCreationModesGetbyid(
+    public static postApiDataIssueCreationModesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIssueCreationModeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-creation-modes/getbyid',
+            url: '/api/data/issue-creation-modes/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -112,14 +112,14 @@ export class DataIssueCreationModesService {
      * @returns ApiResponseOfIReadOnlyListOfIssueCreationModeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueCreationModesGetbyids(
+    public static postApiDataIssueCreationModesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueCreationModeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-creation-modes/getbyids',
+            url: '/api/data/issue-creation-modes/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -135,14 +135,14 @@ export class DataIssueCreationModesService {
      * @returns ApiResponseOfIReadOnlyListOfIssueCreationModeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueCreationModesGetall(
+    public static postApiDataIssueCreationModesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueCreationModeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-creation-modes/getall',
+            url: '/api/data/issue-creation-modes/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -158,14 +158,14 @@ export class DataIssueCreationModesService {
      * @returns ApiResponseOfPagedResultOfIssueCreationModeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueCreationModesGetpaged(
+    public static postApiDataIssueCreationModesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfIssueCreationModeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-creation-modes/getpaged',
+            url: '/api/data/issue-creation-modes/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -180,13 +180,13 @@ export class DataIssueCreationModesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueCreationModesGetstatistics(
+    public static postApiDataIssueCreationModesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-creation-modes/getstatistics',
+            url: '/api/data/issue-creation-modes/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

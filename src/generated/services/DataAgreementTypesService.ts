@@ -20,14 +20,14 @@ export class DataAgreementTypesService {
      * @returns ApiResponseOfAgreementTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAgreementTypesDeletedGetbyid(
+    public static postApiDataAgreementTypesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfAgreementTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/agreement-types/deleted/getbyid',
+            url: '/api/data/agreement-types/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataAgreementTypesService {
      * @returns ApiResponseOfIReadOnlyListOfAgreementTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAgreementTypesDeletedGetall(
+    public static postApiDataAgreementTypesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAgreementTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/agreement-types/deleted/getall',
+            url: '/api/data/agreement-types/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataAgreementTypesService {
      * @returns ApiResponseOfPagedResultOfAgreementTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAgreementTypesDeletedGetpaged(
+    public static postApiDataAgreementTypesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfAgreementTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/agreement-types/deleted/getpaged',
+            url: '/api/data/agreement-types/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataAgreementTypesService {
      * @returns ApiResponseOfAgreementTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAgreementTypesGetbyid(
+    public static postApiDataAgreementTypesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfAgreementTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/agreement-types/getbyid',
+            url: '/api/data/agreement-types/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -112,14 +112,14 @@ export class DataAgreementTypesService {
      * @returns ApiResponseOfIReadOnlyListOfAgreementTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAgreementTypesGetbyids(
+    public static postApiDataAgreementTypesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAgreementTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/agreement-types/getbyids',
+            url: '/api/data/agreement-types/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -135,14 +135,14 @@ export class DataAgreementTypesService {
      * @returns ApiResponseOfIReadOnlyListOfAgreementTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAgreementTypesGetall(
+    public static postApiDataAgreementTypesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAgreementTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/agreement-types/getall',
+            url: '/api/data/agreement-types/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -158,14 +158,14 @@ export class DataAgreementTypesService {
      * @returns ApiResponseOfPagedResultOfAgreementTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAgreementTypesGetpaged(
+    public static postApiDataAgreementTypesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfAgreementTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/agreement-types/getpaged',
+            url: '/api/data/agreement-types/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -180,13 +180,13 @@ export class DataAgreementTypesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataAgreementTypesGetstatistics(
+    public static postApiDataAgreementTypesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/agreement-types/getstatistics',
+            url: '/api/data/agreement-types/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

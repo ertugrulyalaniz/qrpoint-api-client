@@ -25,14 +25,14 @@ export class DataLicencesService {
      * @returns ApiResponseOfLicenceDto OK
      * @throws ApiError
      */
-    public static postApiDataLicencesDeletedGetbyid(
+    public static postApiDataLicencesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfLicenceDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/licences/deleted/getbyid',
+            url: '/api/data/licences/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataLicencesService {
      * @returns ApiResponseOfIReadOnlyListOfLicenceDto OK
      * @throws ApiError
      */
-    public static postApiDataLicencesDeletedGetall(
+    public static postApiDataLicencesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfLicenceDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/licences/deleted/getall',
+            url: '/api/data/licences/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataLicencesService {
      * @returns ApiResponseOfPagedResultOfLicenceDto OK
      * @throws ApiError
      */
-    public static postApiDataLicencesDeletedGetpaged(
+    public static postApiDataLicencesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfLicenceDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/licences/deleted/getpaged',
+            url: '/api/data/licences/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataLicencesService {
      * @returns ApiResponseOfLicenceDto OK
      * @throws ApiError
      */
-    public static postApiDataLicencesGetbyid(
+    public static postApiDataLicencesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfLicenceDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/licences/getbyid',
+            url: '/api/data/licences/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataLicencesService {
      * @returns ApiResponseOfIReadOnlyListOfLicenceDto OK
      * @throws ApiError
      */
-    public static postApiDataLicencesGetbyids(
+    public static postApiDataLicencesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfLicenceDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/licences/getbyids',
+            url: '/api/data/licences/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataLicencesService {
      * @returns ApiResponseOfIReadOnlyListOfLicenceDto OK
      * @throws ApiError
      */
-    public static postApiDataLicencesGetall(
+    public static postApiDataLicencesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfLicenceDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/licences/getall',
+            url: '/api/data/licences/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataLicencesService {
      * @returns ApiResponseOfPagedResultOfLicenceDto OK
      * @throws ApiError
      */
-    public static postApiDataLicencesGetpaged(
+    public static postApiDataLicencesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfLicenceDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/licences/getpaged',
+            url: '/api/data/licences/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataLicencesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataLicencesGetstatistics(
+    public static postApiDataLicencesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/licences/getstatistics',
+            url: '/api/data/licences/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

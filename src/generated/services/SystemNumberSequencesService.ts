@@ -17,7 +17,7 @@ export class SystemNumberSequencesService {
      * @returns ApiResponseOfNumberSequenceValue OK
      * @throws ApiError
      */
-    public static postApiSystemNumberSequencesGetnext(
+    public static postApiSystemNumberSequencesGetNext(
         xClientId: string,
         xTenantId: string,
         requestBody: ApiCommandRequestOfNumberSequenceRequestData,
@@ -25,7 +25,7 @@ export class SystemNumberSequencesService {
     ): CancelablePromise<ApiResponseOfNumberSequenceValue> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/system/number-sequences/getnext',
+            url: '/api/system/number-sequences/getNext',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -47,7 +47,7 @@ export class SystemNumberSequencesService {
      * @returns ApiResponseOfNumberSequenceValue OK
      * @throws ApiError
      */
-    public static postApiSystemNumberSequencesGetcurrent(
+    public static postApiSystemNumberSequencesGetCurrent(
         xClientId: string,
         xTenantId: string,
         requestBody: ApiQueryRequestOfNumberSequenceRequestData,
@@ -55,7 +55,7 @@ export class SystemNumberSequencesService {
     ): CancelablePromise<ApiResponseOfNumberSequenceValue> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/system/number-sequences/getcurrent',
+            url: '/api/system/number-sequences/getCurrent',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

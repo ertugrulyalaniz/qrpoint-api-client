@@ -25,14 +25,14 @@ export class DataAddressesService {
      * @returns ApiResponseOfAddressDto OK
      * @throws ApiError
      */
-    public static postApiDataAddressesDeletedGetbyid(
+    public static postApiDataAddressesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfAddressDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/addresses/deleted/getbyid',
+            url: '/api/data/addresses/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataAddressesService {
      * @returns ApiResponseOfIReadOnlyListOfAddressDto OK
      * @throws ApiError
      */
-    public static postApiDataAddressesDeletedGetall(
+    public static postApiDataAddressesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAddressDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/addresses/deleted/getall',
+            url: '/api/data/addresses/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataAddressesService {
      * @returns ApiResponseOfPagedResultOfAddressDto OK
      * @throws ApiError
      */
-    public static postApiDataAddressesDeletedGetpaged(
+    public static postApiDataAddressesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfAddressDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/addresses/deleted/getpaged',
+            url: '/api/data/addresses/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataAddressesService {
      * @returns ApiResponseOfAddressDto OK
      * @throws ApiError
      */
-    public static postApiDataAddressesGetbyid(
+    public static postApiDataAddressesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfAddressDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/addresses/getbyid',
+            url: '/api/data/addresses/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataAddressesService {
      * @returns ApiResponseOfIReadOnlyListOfAddressDto OK
      * @throws ApiError
      */
-    public static postApiDataAddressesGetbyids(
+    public static postApiDataAddressesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAddressDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/addresses/getbyids',
+            url: '/api/data/addresses/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataAddressesService {
      * @returns ApiResponseOfIReadOnlyListOfAddressDto OK
      * @throws ApiError
      */
-    public static postApiDataAddressesGetall(
+    public static postApiDataAddressesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAddressDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/addresses/getall',
+            url: '/api/data/addresses/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataAddressesService {
      * @returns ApiResponseOfPagedResultOfAddressDto OK
      * @throws ApiError
      */
-    public static postApiDataAddressesGetpaged(
+    public static postApiDataAddressesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfAddressDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/addresses/getpaged',
+            url: '/api/data/addresses/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataAddressesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataAddressesGetstatistics(
+    public static postApiDataAddressesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/addresses/getstatistics',
+            url: '/api/data/addresses/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

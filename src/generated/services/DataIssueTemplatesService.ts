@@ -25,14 +25,14 @@ export class DataIssueTemplatesService {
      * @returns ApiResponseOfIssueTemplateDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTemplatesDeletedGetbyid(
+    public static postApiDataIssueTemplatesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIssueTemplateDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-templates/deleted/getbyid',
+            url: '/api/data/issue-templates/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataIssueTemplatesService {
      * @returns ApiResponseOfIReadOnlyListOfIssueTemplateDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTemplatesDeletedGetall(
+    public static postApiDataIssueTemplatesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueTemplateDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-templates/deleted/getall',
+            url: '/api/data/issue-templates/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataIssueTemplatesService {
      * @returns ApiResponseOfPagedResultOfIssueTemplateDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTemplatesDeletedGetpaged(
+    public static postApiDataIssueTemplatesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfIssueTemplateDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-templates/deleted/getpaged',
+            url: '/api/data/issue-templates/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataIssueTemplatesService {
      * @returns ApiResponseOfIssueTemplateDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTemplatesGetbyid(
+    public static postApiDataIssueTemplatesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIssueTemplateDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-templates/getbyid',
+            url: '/api/data/issue-templates/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataIssueTemplatesService {
      * @returns ApiResponseOfIReadOnlyListOfIssueTemplateDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTemplatesGetbyids(
+    public static postApiDataIssueTemplatesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueTemplateDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-templates/getbyids',
+            url: '/api/data/issue-templates/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataIssueTemplatesService {
      * @returns ApiResponseOfIReadOnlyListOfIssueTemplateDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTemplatesGetall(
+    public static postApiDataIssueTemplatesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueTemplateDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-templates/getall',
+            url: '/api/data/issue-templates/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataIssueTemplatesService {
      * @returns ApiResponseOfPagedResultOfIssueTemplateDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTemplatesGetpaged(
+    public static postApiDataIssueTemplatesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfIssueTemplateDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-templates/getpaged',
+            url: '/api/data/issue-templates/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataIssueTemplatesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTemplatesGetstatistics(
+    public static postApiDataIssueTemplatesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-templates/getstatistics',
+            url: '/api/data/issue-templates/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

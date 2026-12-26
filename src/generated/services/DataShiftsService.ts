@@ -25,14 +25,14 @@ export class DataShiftsService {
      * @returns ApiResponseOfShiftDto OK
      * @throws ApiError
      */
-    public static postApiDataShiftsDeletedGetbyid(
+    public static postApiDataShiftsDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfShiftDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/shifts/deleted/getbyid',
+            url: '/api/data/shifts/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataShiftsService {
      * @returns ApiResponseOfIReadOnlyListOfShiftDto OK
      * @throws ApiError
      */
-    public static postApiDataShiftsDeletedGetall(
+    public static postApiDataShiftsDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfShiftDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/shifts/deleted/getall',
+            url: '/api/data/shifts/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataShiftsService {
      * @returns ApiResponseOfPagedResultOfShiftDto OK
      * @throws ApiError
      */
-    public static postApiDataShiftsDeletedGetpaged(
+    public static postApiDataShiftsDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfShiftDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/shifts/deleted/getpaged',
+            url: '/api/data/shifts/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataShiftsService {
      * @returns ApiResponseOfShiftDto OK
      * @throws ApiError
      */
-    public static postApiDataShiftsGetbyid(
+    public static postApiDataShiftsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfShiftDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/shifts/getbyid',
+            url: '/api/data/shifts/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataShiftsService {
      * @returns ApiResponseOfIReadOnlyListOfShiftDto OK
      * @throws ApiError
      */
-    public static postApiDataShiftsGetbyids(
+    public static postApiDataShiftsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfShiftDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/shifts/getbyids',
+            url: '/api/data/shifts/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataShiftsService {
      * @returns ApiResponseOfIReadOnlyListOfShiftDto OK
      * @throws ApiError
      */
-    public static postApiDataShiftsGetall(
+    public static postApiDataShiftsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfShiftDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/shifts/getall',
+            url: '/api/data/shifts/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataShiftsService {
      * @returns ApiResponseOfPagedResultOfShiftDto OK
      * @throws ApiError
      */
-    public static postApiDataShiftsGetpaged(
+    public static postApiDataShiftsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfShiftDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/shifts/getpaged',
+            url: '/api/data/shifts/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataShiftsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataShiftsGetstatistics(
+    public static postApiDataShiftsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/shifts/getstatistics',
+            url: '/api/data/shifts/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

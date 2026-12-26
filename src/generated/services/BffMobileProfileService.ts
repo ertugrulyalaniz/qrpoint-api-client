@@ -15,7 +15,7 @@ export class BffMobileProfileService {
      * @returns string OK
      * @throws ApiError
      */
-    public static postApiBffMobileProfileGetall(
+    public static postApiBffMobileProfileGetAll(
         xClientId: string,
         xTenantId: string,
         requestBody: LoginPinRequestApiRequest,
@@ -23,7 +23,7 @@ export class BffMobileProfileService {
     ): CancelablePromise<string> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/bff/mobile/profile/getall',
+            url: '/api/bff/mobile/profile/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

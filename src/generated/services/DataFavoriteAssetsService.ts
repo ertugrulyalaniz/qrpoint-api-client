@@ -25,14 +25,14 @@ export class DataFavoriteAssetsService {
      * @returns ApiResponseOfFavoriteAssetDto OK
      * @throws ApiError
      */
-    public static postApiDataFavoriteAssetsDeletedGetbyid(
+    public static postApiDataFavoriteAssetsDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfFavoriteAssetDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/favorite-assets/deleted/getbyid',
+            url: '/api/data/favorite-assets/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataFavoriteAssetsService {
      * @returns ApiResponseOfIReadOnlyListOfFavoriteAssetDto OK
      * @throws ApiError
      */
-    public static postApiDataFavoriteAssetsDeletedGetall(
+    public static postApiDataFavoriteAssetsDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfFavoriteAssetDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/favorite-assets/deleted/getall',
+            url: '/api/data/favorite-assets/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataFavoriteAssetsService {
      * @returns ApiResponseOfPagedResultOfFavoriteAssetDto OK
      * @throws ApiError
      */
-    public static postApiDataFavoriteAssetsDeletedGetpaged(
+    public static postApiDataFavoriteAssetsDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfFavoriteAssetDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/favorite-assets/deleted/getpaged',
+            url: '/api/data/favorite-assets/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataFavoriteAssetsService {
      * @returns ApiResponseOfFavoriteAssetDto OK
      * @throws ApiError
      */
-    public static postApiDataFavoriteAssetsGetbyid(
+    public static postApiDataFavoriteAssetsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfFavoriteAssetDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/favorite-assets/getbyid',
+            url: '/api/data/favorite-assets/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataFavoriteAssetsService {
      * @returns ApiResponseOfIReadOnlyListOfFavoriteAssetDto OK
      * @throws ApiError
      */
-    public static postApiDataFavoriteAssetsGetbyids(
+    public static postApiDataFavoriteAssetsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfFavoriteAssetDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/favorite-assets/getbyids',
+            url: '/api/data/favorite-assets/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataFavoriteAssetsService {
      * @returns ApiResponseOfIReadOnlyListOfFavoriteAssetDto OK
      * @throws ApiError
      */
-    public static postApiDataFavoriteAssetsGetall(
+    public static postApiDataFavoriteAssetsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfFavoriteAssetDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/favorite-assets/getall',
+            url: '/api/data/favorite-assets/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataFavoriteAssetsService {
      * @returns ApiResponseOfPagedResultOfFavoriteAssetDto OK
      * @throws ApiError
      */
-    public static postApiDataFavoriteAssetsGetpaged(
+    public static postApiDataFavoriteAssetsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfFavoriteAssetDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/favorite-assets/getpaged',
+            url: '/api/data/favorite-assets/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataFavoriteAssetsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataFavoriteAssetsGetstatistics(
+    public static postApiDataFavoriteAssetsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/favorite-assets/getstatistics',
+            url: '/api/data/favorite-assets/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

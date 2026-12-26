@@ -25,14 +25,14 @@ export class DataJobPositionsService {
      * @returns ApiResponseOfJobPositionDto OK
      * @throws ApiError
      */
-    public static postApiDataJobPositionsDeletedGetbyid(
+    public static postApiDataJobPositionsDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfJobPositionDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/job-positions/deleted/getbyid',
+            url: '/api/data/job-positions/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataJobPositionsService {
      * @returns ApiResponseOfIReadOnlyListOfJobPositionDto OK
      * @throws ApiError
      */
-    public static postApiDataJobPositionsDeletedGetall(
+    public static postApiDataJobPositionsDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfJobPositionDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/job-positions/deleted/getall',
+            url: '/api/data/job-positions/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataJobPositionsService {
      * @returns ApiResponseOfPagedResultOfJobPositionDto OK
      * @throws ApiError
      */
-    public static postApiDataJobPositionsDeletedGetpaged(
+    public static postApiDataJobPositionsDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfJobPositionDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/job-positions/deleted/getpaged',
+            url: '/api/data/job-positions/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataJobPositionsService {
      * @returns ApiResponseOfJobPositionDto OK
      * @throws ApiError
      */
-    public static postApiDataJobPositionsGetbyid(
+    public static postApiDataJobPositionsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfJobPositionDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/job-positions/getbyid',
+            url: '/api/data/job-positions/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataJobPositionsService {
      * @returns ApiResponseOfIReadOnlyListOfJobPositionDto OK
      * @throws ApiError
      */
-    public static postApiDataJobPositionsGetbyids(
+    public static postApiDataJobPositionsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfJobPositionDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/job-positions/getbyids',
+            url: '/api/data/job-positions/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataJobPositionsService {
      * @returns ApiResponseOfIReadOnlyListOfJobPositionDto OK
      * @throws ApiError
      */
-    public static postApiDataJobPositionsGetall(
+    public static postApiDataJobPositionsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfJobPositionDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/job-positions/getall',
+            url: '/api/data/job-positions/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataJobPositionsService {
      * @returns ApiResponseOfPagedResultOfJobPositionDto OK
      * @throws ApiError
      */
-    public static postApiDataJobPositionsGetpaged(
+    public static postApiDataJobPositionsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfJobPositionDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/job-positions/getpaged',
+            url: '/api/data/job-positions/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataJobPositionsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataJobPositionsGetstatistics(
+    public static postApiDataJobPositionsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/job-positions/getstatistics',
+            url: '/api/data/job-positions/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

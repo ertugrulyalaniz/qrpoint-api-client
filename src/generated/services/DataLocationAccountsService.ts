@@ -140,14 +140,14 @@ export class DataLocationAccountsService {
      * @returns ApiResponseOfLocationAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataLocationAccountsGetbyid(
+    public static postApiDataLocationAccountsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfLocationAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/location-accounts/getbyid',
+            url: '/api/data/location-accounts/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -163,14 +163,14 @@ export class DataLocationAccountsService {
      * @returns ApiResponseOfIReadOnlyListOfLocationAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataLocationAccountsGetbyids(
+    public static postApiDataLocationAccountsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfLocationAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/location-accounts/getbyids',
+            url: '/api/data/location-accounts/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -186,14 +186,14 @@ export class DataLocationAccountsService {
      * @returns ApiResponseOfIReadOnlyListOfLocationAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataLocationAccountsGetall(
+    public static postApiDataLocationAccountsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfLocationAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/location-accounts/getall',
+            url: '/api/data/location-accounts/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -209,14 +209,14 @@ export class DataLocationAccountsService {
      * @returns ApiResponseOfPagedResultOfLocationAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataLocationAccountsGetpaged(
+    public static postApiDataLocationAccountsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfLocationAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/location-accounts/getpaged',
+            url: '/api/data/location-accounts/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -231,13 +231,13 @@ export class DataLocationAccountsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataLocationAccountsGetstatistics(
+    public static postApiDataLocationAccountsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/location-accounts/getstatistics',
+            url: '/api/data/location-accounts/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

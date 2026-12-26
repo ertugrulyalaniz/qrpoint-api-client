@@ -25,14 +25,14 @@ export class DataItemCategoryRolesService {
      * @returns ApiResponseOfItemCategoryRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcategoryrolesDeletedGetbyid(
+    public static postApiDataItemCategoryRolesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfItemCategoryRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcategoryroles/deleted/getbyid',
+            url: '/api/data/itemCategoryRoles/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataItemCategoryRolesService {
      * @returns ApiResponseOfIReadOnlyListOfItemCategoryRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcategoryrolesDeletedGetall(
+    public static postApiDataItemCategoryRolesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemCategoryRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcategoryroles/deleted/getall',
+            url: '/api/data/itemCategoryRoles/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataItemCategoryRolesService {
      * @returns ApiResponseOfPagedResultOfItemCategoryRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcategoryrolesDeletedGetpaged(
+    public static postApiDataItemCategoryRolesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfItemCategoryRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcategoryroles/deleted/getpaged',
+            url: '/api/data/itemCategoryRoles/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -94,14 +94,14 @@ export class DataItemCategoryRolesService {
      * @returns ApiResponseOfIdData OK
      * @throws ApiError
      */
-    public static postApiDataItemcategoryrolesDeletedRestore(
+    public static postApiDataItemCategoryRolesDeletedRestore(
         xClientId: string,
         requestBody: ApiCommandRequestOfIdDataAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIdData> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcategoryroles/deleted/restore',
+            url: '/api/data/itemCategoryRoles/deleted/restore',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -117,14 +117,14 @@ export class DataItemCategoryRolesService {
      * @returns ApiResponseOfIdData OK
      * @throws ApiError
      */
-    public static postApiDataItemcategoryrolesDeletedDelete(
+    public static postApiDataItemCategoryRolesDeletedDelete(
         xClientId: string,
         requestBody: ApiCommandRequestOfIdDataAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIdData> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcategoryroles/deleted/delete',
+            url: '/api/data/itemCategoryRoles/deleted/delete',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -140,14 +140,14 @@ export class DataItemCategoryRolesService {
      * @returns ApiResponseOfItemCategoryRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcategoryrolesCreate(
+    public static postApiDataItemCategoryRolesCreate(
         xClientId: string,
         requestBody: ApiCommandRequestOfItemCategoryRoleDtoAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfItemCategoryRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcategoryroles/create',
+            url: '/api/data/itemCategoryRoles/create',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -163,14 +163,14 @@ export class DataItemCategoryRolesService {
      * @returns ApiResponseOfItemCategoryRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcategoryrolesUpdate(
+    public static postApiDataItemCategoryRolesUpdate(
         xClientId: string,
         requestBody: ApiCommandRequestOfItemCategoryRoleDtoAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfItemCategoryRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcategoryroles/update',
+            url: '/api/data/itemCategoryRoles/update',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -186,14 +186,14 @@ export class DataItemCategoryRolesService {
      * @returns ApiResponseOfIdData OK
      * @throws ApiError
      */
-    public static postApiDataItemcategoryrolesDelete(
+    public static postApiDataItemCategoryRolesDelete(
         xClientId: string,
         requestBody: ApiCommandRequestOfIdDataAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIdData> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcategoryroles/delete',
+            url: '/api/data/itemCategoryRoles/delete',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -209,14 +209,14 @@ export class DataItemCategoryRolesService {
      * @returns ApiResponseOfIReadOnlyListOfItemCategoryRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcategoryrolesBatch(
+    public static postApiDataItemCategoryRolesBatch(
         xClientId: string,
         requestBody: ApiCommandRequestOfListOfItemCategoryRoleDtoAndBatchCommandOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemCategoryRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcategoryroles/batch',
+            url: '/api/data/itemCategoryRoles/batch',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -232,14 +232,14 @@ export class DataItemCategoryRolesService {
      * @returns ApiResponseOfIReadOnlyListOfItemCategoryRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcategoryrolesBulk(
+    public static postApiDataItemCategoryRolesBulk(
         xClientId: string,
         requestBody: ApiCommandRequestOfListOfItemCategoryRoleDtoAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemCategoryRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcategoryroles/bulk',
+            url: '/api/data/itemCategoryRoles/bulk',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataItemCategoryRolesService {
      * @returns ApiResponseOfItemCategoryRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcategoryrolesGetbyid(
+    public static postApiDataItemCategoryRolesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfItemCategoryRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcategoryroles/getbyid',
+            url: '/api/data/itemCategoryRoles/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataItemCategoryRolesService {
      * @returns ApiResponseOfIReadOnlyListOfItemCategoryRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcategoryrolesGetbyids(
+    public static postApiDataItemCategoryRolesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemCategoryRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcategoryroles/getbyids',
+            url: '/api/data/itemCategoryRoles/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataItemCategoryRolesService {
      * @returns ApiResponseOfIReadOnlyListOfItemCategoryRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcategoryrolesGetall(
+    public static postApiDataItemCategoryRolesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemCategoryRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcategoryroles/getall',
+            url: '/api/data/itemCategoryRoles/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataItemCategoryRolesService {
      * @returns ApiResponseOfPagedResultOfItemCategoryRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcategoryrolesGetpaged(
+    public static postApiDataItemCategoryRolesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfItemCategoryRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcategoryroles/getpaged',
+            url: '/api/data/itemCategoryRoles/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataItemCategoryRolesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataItemcategoryrolesGetstatistics(
+    public static postApiDataItemCategoryRolesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/itemcategoryroles/getstatistics',
+            url: '/api/data/itemCategoryRoles/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

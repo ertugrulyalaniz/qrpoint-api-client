@@ -20,14 +20,14 @@ export class DataAssetTypesService {
      * @returns ApiResponseOfAssetTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetTypesDeletedGetbyid(
+    public static postApiDataAssetTypesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfAssetTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-types/deleted/getbyid',
+            url: '/api/data/asset-types/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataAssetTypesService {
      * @returns ApiResponseOfIReadOnlyListOfAssetTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetTypesDeletedGetall(
+    public static postApiDataAssetTypesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAssetTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-types/deleted/getall',
+            url: '/api/data/asset-types/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataAssetTypesService {
      * @returns ApiResponseOfPagedResultOfAssetTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetTypesDeletedGetpaged(
+    public static postApiDataAssetTypesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfAssetTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-types/deleted/getpaged',
+            url: '/api/data/asset-types/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataAssetTypesService {
      * @returns ApiResponseOfAssetTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetTypesGetbyid(
+    public static postApiDataAssetTypesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfAssetTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-types/getbyid',
+            url: '/api/data/asset-types/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -112,14 +112,14 @@ export class DataAssetTypesService {
      * @returns ApiResponseOfIReadOnlyListOfAssetTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetTypesGetbyids(
+    public static postApiDataAssetTypesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAssetTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-types/getbyids',
+            url: '/api/data/asset-types/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -135,14 +135,14 @@ export class DataAssetTypesService {
      * @returns ApiResponseOfIReadOnlyListOfAssetTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetTypesGetall(
+    public static postApiDataAssetTypesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAssetTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-types/getall',
+            url: '/api/data/asset-types/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -158,14 +158,14 @@ export class DataAssetTypesService {
      * @returns ApiResponseOfPagedResultOfAssetTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetTypesGetpaged(
+    public static postApiDataAssetTypesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfAssetTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-types/getpaged',
+            url: '/api/data/asset-types/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -180,13 +180,13 @@ export class DataAssetTypesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetTypesGetstatistics(
+    public static postApiDataAssetTypesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-types/getstatistics',
+            url: '/api/data/asset-types/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

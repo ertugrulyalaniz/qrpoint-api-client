@@ -9,7 +9,7 @@ export type UserAccountDto = {
     accountId?: number | string;
     firstName: string;
     lastName: string;
-    fullName?: string | null;
+    fullName?: string;
     jobPositionId?: number | string;
     phoneNumber: string;
     eMail?: string | null;

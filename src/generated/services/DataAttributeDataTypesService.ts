@@ -20,14 +20,14 @@ export class DataAttributeDataTypesService {
      * @returns ApiResponseOfAttributeDataTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAttributeDataTypesGetbyid(
+    public static postApiDataAttributeDataTypesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfAttributeDataTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/attribute-data-types/getbyid',
+            url: '/api/data/attribute-data-types/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataAttributeDataTypesService {
      * @returns ApiResponseOfIReadOnlyListOfAttributeDataTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAttributeDataTypesGetbyids(
+    public static postApiDataAttributeDataTypesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAttributeDataTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/attribute-data-types/getbyids',
+            url: '/api/data/attribute-data-types/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataAttributeDataTypesService {
      * @returns ApiResponseOfIReadOnlyListOfAttributeDataTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAttributeDataTypesGetall(
+    public static postApiDataAttributeDataTypesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAttributeDataTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/attribute-data-types/getall',
+            url: '/api/data/attribute-data-types/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataAttributeDataTypesService {
      * @returns ApiResponseOfPagedResultOfAttributeDataTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAttributeDataTypesGetpaged(
+    public static postApiDataAttributeDataTypesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfAttributeDataTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/attribute-data-types/getpaged',
+            url: '/api/data/attribute-data-types/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -111,13 +111,13 @@ export class DataAttributeDataTypesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataAttributeDataTypesGetstatistics(
+    public static postApiDataAttributeDataTypesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/attribute-data-types/getstatistics',
+            url: '/api/data/attribute-data-types/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

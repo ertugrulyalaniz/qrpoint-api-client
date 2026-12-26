@@ -25,14 +25,14 @@ export class DataItemsService {
      * @returns ApiResponseOfItemDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsDeletedGetbyid(
+    public static postApiDataItemsDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfItemDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/items/deleted/getbyid',
+            url: '/api/data/items/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataItemsService {
      * @returns ApiResponseOfIReadOnlyListOfItemDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsDeletedGetall(
+    public static postApiDataItemsDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/items/deleted/getall',
+            url: '/api/data/items/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataItemsService {
      * @returns ApiResponseOfPagedResultOfItemDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsDeletedGetpaged(
+    public static postApiDataItemsDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfItemDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/items/deleted/getpaged',
+            url: '/api/data/items/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataItemsService {
      * @returns ApiResponseOfItemDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsGetbyid(
+    public static postApiDataItemsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfItemDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/items/getbyid',
+            url: '/api/data/items/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataItemsService {
      * @returns ApiResponseOfIReadOnlyListOfItemDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsGetbyids(
+    public static postApiDataItemsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/items/getbyids',
+            url: '/api/data/items/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataItemsService {
      * @returns ApiResponseOfIReadOnlyListOfItemDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsGetall(
+    public static postApiDataItemsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/items/getall',
+            url: '/api/data/items/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataItemsService {
      * @returns ApiResponseOfPagedResultOfItemDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsGetpaged(
+    public static postApiDataItemsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfItemDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/items/getpaged',
+            url: '/api/data/items/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataItemsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataItemsGetstatistics(
+    public static postApiDataItemsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/items/getstatistics',
+            url: '/api/data/items/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

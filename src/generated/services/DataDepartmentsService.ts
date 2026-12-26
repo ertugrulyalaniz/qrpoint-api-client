@@ -25,14 +25,14 @@ export class DataDepartmentsService {
      * @returns ApiResponseOfDepartmentDto OK
      * @throws ApiError
      */
-    public static postApiDataDepartmentsDeletedGetbyid(
+    public static postApiDataDepartmentsDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfDepartmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/departments/deleted/getbyid',
+            url: '/api/data/departments/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataDepartmentsService {
      * @returns ApiResponseOfIReadOnlyListOfDepartmentDto OK
      * @throws ApiError
      */
-    public static postApiDataDepartmentsDeletedGetall(
+    public static postApiDataDepartmentsDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfDepartmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/departments/deleted/getall',
+            url: '/api/data/departments/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataDepartmentsService {
      * @returns ApiResponseOfPagedResultOfDepartmentDto OK
      * @throws ApiError
      */
-    public static postApiDataDepartmentsDeletedGetpaged(
+    public static postApiDataDepartmentsDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfDepartmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/departments/deleted/getpaged',
+            url: '/api/data/departments/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataDepartmentsService {
      * @returns ApiResponseOfDepartmentDto OK
      * @throws ApiError
      */
-    public static postApiDataDepartmentsGetbyid(
+    public static postApiDataDepartmentsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfDepartmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/departments/getbyid',
+            url: '/api/data/departments/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataDepartmentsService {
      * @returns ApiResponseOfIReadOnlyListOfDepartmentDto OK
      * @throws ApiError
      */
-    public static postApiDataDepartmentsGetbyids(
+    public static postApiDataDepartmentsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfDepartmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/departments/getbyids',
+            url: '/api/data/departments/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataDepartmentsService {
      * @returns ApiResponseOfIReadOnlyListOfDepartmentDto OK
      * @throws ApiError
      */
-    public static postApiDataDepartmentsGetall(
+    public static postApiDataDepartmentsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfDepartmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/departments/getall',
+            url: '/api/data/departments/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataDepartmentsService {
      * @returns ApiResponseOfPagedResultOfDepartmentDto OK
      * @throws ApiError
      */
-    public static postApiDataDepartmentsGetpaged(
+    public static postApiDataDepartmentsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfDepartmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/departments/getpaged',
+            url: '/api/data/departments/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataDepartmentsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataDepartmentsGetstatistics(
+    public static postApiDataDepartmentsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/departments/getstatistics',
+            url: '/api/data/departments/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

@@ -25,14 +25,14 @@ export class DataDistrictsService {
      * @returns ApiResponseOfDistrictDto OK
      * @throws ApiError
      */
-    public static postApiDataDistrictsDeletedGetbyid(
+    public static postApiDataDistrictsDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfDistrictDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/districts/deleted/getbyid',
+            url: '/api/data/districts/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataDistrictsService {
      * @returns ApiResponseOfIReadOnlyListOfDistrictDto OK
      * @throws ApiError
      */
-    public static postApiDataDistrictsDeletedGetall(
+    public static postApiDataDistrictsDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfDistrictDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/districts/deleted/getall',
+            url: '/api/data/districts/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataDistrictsService {
      * @returns ApiResponseOfPagedResultOfDistrictDto OK
      * @throws ApiError
      */
-    public static postApiDataDistrictsDeletedGetpaged(
+    public static postApiDataDistrictsDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfDistrictDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/districts/deleted/getpaged',
+            url: '/api/data/districts/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataDistrictsService {
      * @returns ApiResponseOfDistrictDto OK
      * @throws ApiError
      */
-    public static postApiDataDistrictsGetbyid(
+    public static postApiDataDistrictsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfDistrictDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/districts/getbyid',
+            url: '/api/data/districts/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataDistrictsService {
      * @returns ApiResponseOfIReadOnlyListOfDistrictDto OK
      * @throws ApiError
      */
-    public static postApiDataDistrictsGetbyids(
+    public static postApiDataDistrictsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfDistrictDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/districts/getbyids',
+            url: '/api/data/districts/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataDistrictsService {
      * @returns ApiResponseOfIReadOnlyListOfDistrictDto OK
      * @throws ApiError
      */
-    public static postApiDataDistrictsGetall(
+    public static postApiDataDistrictsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfDistrictDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/districts/getall',
+            url: '/api/data/districts/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataDistrictsService {
      * @returns ApiResponseOfPagedResultOfDistrictDto OK
      * @throws ApiError
      */
-    public static postApiDataDistrictsGetpaged(
+    public static postApiDataDistrictsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfDistrictDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/districts/getpaged',
+            url: '/api/data/districts/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataDistrictsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataDistrictsGetstatistics(
+    public static postApiDataDistrictsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/districts/getstatistics',
+            url: '/api/data/districts/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

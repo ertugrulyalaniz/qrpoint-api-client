@@ -20,14 +20,14 @@ export class DataCalibrationPlanAccountsService {
      * @returns ApiResponseOfCalibrationPlanAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataCalibrationPlanAccountsGetbyid(
+    public static postApiDataCalibrationPlanAccountsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfCalibrationPlanAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/calibration-plan-accounts/getbyid',
+            url: '/api/data/calibration-plan-accounts/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataCalibrationPlanAccountsService {
      * @returns ApiResponseOfIReadOnlyListOfCalibrationPlanAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataCalibrationPlanAccountsGetbyids(
+    public static postApiDataCalibrationPlanAccountsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfCalibrationPlanAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/calibration-plan-accounts/getbyids',
+            url: '/api/data/calibration-plan-accounts/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataCalibrationPlanAccountsService {
      * @returns ApiResponseOfIReadOnlyListOfCalibrationPlanAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataCalibrationPlanAccountsGetall(
+    public static postApiDataCalibrationPlanAccountsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfCalibrationPlanAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/calibration-plan-accounts/getall',
+            url: '/api/data/calibration-plan-accounts/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataCalibrationPlanAccountsService {
      * @returns ApiResponseOfPagedResultOfCalibrationPlanAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataCalibrationPlanAccountsGetpaged(
+    public static postApiDataCalibrationPlanAccountsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfCalibrationPlanAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/calibration-plan-accounts/getpaged',
+            url: '/api/data/calibration-plan-accounts/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -111,13 +111,13 @@ export class DataCalibrationPlanAccountsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataCalibrationPlanAccountsGetstatistics(
+    public static postApiDataCalibrationPlanAccountsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/calibration-plan-accounts/getstatistics',
+            url: '/api/data/calibration-plan-accounts/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

@@ -25,14 +25,14 @@ export class DataLicencedModulesService {
      * @returns ApiResponseOfLicencedModuleDto OK
      * @throws ApiError
      */
-    public static postApiDataLicencedModulesDeletedGetbyid(
+    public static postApiDataLicencedModulesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfLicencedModuleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/licenced-modules/deleted/getbyid',
+            url: '/api/data/licenced-modules/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataLicencedModulesService {
      * @returns ApiResponseOfIReadOnlyListOfLicencedModuleDto OK
      * @throws ApiError
      */
-    public static postApiDataLicencedModulesDeletedGetall(
+    public static postApiDataLicencedModulesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfLicencedModuleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/licenced-modules/deleted/getall',
+            url: '/api/data/licenced-modules/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataLicencedModulesService {
      * @returns ApiResponseOfPagedResultOfLicencedModuleDto OK
      * @throws ApiError
      */
-    public static postApiDataLicencedModulesDeletedGetpaged(
+    public static postApiDataLicencedModulesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfLicencedModuleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/licenced-modules/deleted/getpaged',
+            url: '/api/data/licenced-modules/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataLicencedModulesService {
      * @returns ApiResponseOfLicencedModuleDto OK
      * @throws ApiError
      */
-    public static postApiDataLicencedModulesGetbyid(
+    public static postApiDataLicencedModulesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfLicencedModuleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/licenced-modules/getbyid',
+            url: '/api/data/licenced-modules/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataLicencedModulesService {
      * @returns ApiResponseOfIReadOnlyListOfLicencedModuleDto OK
      * @throws ApiError
      */
-    public static postApiDataLicencedModulesGetbyids(
+    public static postApiDataLicencedModulesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfLicencedModuleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/licenced-modules/getbyids',
+            url: '/api/data/licenced-modules/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataLicencedModulesService {
      * @returns ApiResponseOfIReadOnlyListOfLicencedModuleDto OK
      * @throws ApiError
      */
-    public static postApiDataLicencedModulesGetall(
+    public static postApiDataLicencedModulesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfLicencedModuleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/licenced-modules/getall',
+            url: '/api/data/licenced-modules/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataLicencedModulesService {
      * @returns ApiResponseOfPagedResultOfLicencedModuleDto OK
      * @throws ApiError
      */
-    public static postApiDataLicencedModulesGetpaged(
+    public static postApiDataLicencedModulesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfLicencedModuleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/licenced-modules/getpaged',
+            url: '/api/data/licenced-modules/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataLicencedModulesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataLicencedModulesGetstatistics(
+    public static postApiDataLicencedModulesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/licenced-modules/getstatistics',
+            url: '/api/data/licenced-modules/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

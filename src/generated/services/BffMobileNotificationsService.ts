@@ -14,14 +14,14 @@ export class BffMobileNotificationsService {
      * @returns ApiResponseOfGetAllMobileNotificationsResult OK
      * @throws ApiError
      */
-    public static postApiBffMobileNotificationsGetall(
+    public static postApiBffMobileNotificationsGetAll(
         xClientId: string,
         xTenantId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfGetAllMobileNotificationsResult> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/bff/mobile/notifications/getall',
+            url: '/api/bff/mobile/notifications/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

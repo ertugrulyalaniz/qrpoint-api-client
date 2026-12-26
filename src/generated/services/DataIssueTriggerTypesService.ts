@@ -20,14 +20,14 @@ export class DataIssueTriggerTypesService {
      * @returns ApiResponseOfIssueTriggerTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTriggerTypesDeletedGetbyid(
+    public static postApiDataIssueTriggerTypesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIssueTriggerTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-trigger-types/deleted/getbyid',
+            url: '/api/data/issue-trigger-types/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataIssueTriggerTypesService {
      * @returns ApiResponseOfIReadOnlyListOfIssueTriggerTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTriggerTypesDeletedGetall(
+    public static postApiDataIssueTriggerTypesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueTriggerTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-trigger-types/deleted/getall',
+            url: '/api/data/issue-trigger-types/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataIssueTriggerTypesService {
      * @returns ApiResponseOfPagedResultOfIssueTriggerTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTriggerTypesDeletedGetpaged(
+    public static postApiDataIssueTriggerTypesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfIssueTriggerTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-trigger-types/deleted/getpaged',
+            url: '/api/data/issue-trigger-types/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataIssueTriggerTypesService {
      * @returns ApiResponseOfIssueTriggerTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTriggerTypesGetbyid(
+    public static postApiDataIssueTriggerTypesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIssueTriggerTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-trigger-types/getbyid',
+            url: '/api/data/issue-trigger-types/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -112,14 +112,14 @@ export class DataIssueTriggerTypesService {
      * @returns ApiResponseOfIReadOnlyListOfIssueTriggerTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTriggerTypesGetbyids(
+    public static postApiDataIssueTriggerTypesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueTriggerTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-trigger-types/getbyids',
+            url: '/api/data/issue-trigger-types/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -135,14 +135,14 @@ export class DataIssueTriggerTypesService {
      * @returns ApiResponseOfIReadOnlyListOfIssueTriggerTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTriggerTypesGetall(
+    public static postApiDataIssueTriggerTypesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueTriggerTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-trigger-types/getall',
+            url: '/api/data/issue-trigger-types/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -158,14 +158,14 @@ export class DataIssueTriggerTypesService {
      * @returns ApiResponseOfPagedResultOfIssueTriggerTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTriggerTypesGetpaged(
+    public static postApiDataIssueTriggerTypesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfIssueTriggerTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-trigger-types/getpaged',
+            url: '/api/data/issue-trigger-types/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -180,13 +180,13 @@ export class DataIssueTriggerTypesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueTriggerTypesGetstatistics(
+    public static postApiDataIssueTriggerTypesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-trigger-types/getstatistics',
+            url: '/api/data/issue-trigger-types/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

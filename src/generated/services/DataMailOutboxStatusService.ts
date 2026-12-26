@@ -20,14 +20,14 @@ export class DataMailOutboxStatusService {
      * @returns ApiResponseOfMailOutboxStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataMailOutboxStatusDeletedGetbyid(
+    public static postApiDataMailOutboxStatusDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfMailOutboxStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/mail-outbox-status/deleted/getbyid',
+            url: '/api/data/mail-outbox-status/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataMailOutboxStatusService {
      * @returns ApiResponseOfIReadOnlyListOfMailOutboxStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataMailOutboxStatusDeletedGetall(
+    public static postApiDataMailOutboxStatusDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfMailOutboxStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/mail-outbox-status/deleted/getall',
+            url: '/api/data/mail-outbox-status/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataMailOutboxStatusService {
      * @returns ApiResponseOfPagedResultOfMailOutboxStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataMailOutboxStatusDeletedGetpaged(
+    public static postApiDataMailOutboxStatusDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfMailOutboxStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/mail-outbox-status/deleted/getpaged',
+            url: '/api/data/mail-outbox-status/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataMailOutboxStatusService {
      * @returns ApiResponseOfMailOutboxStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataMailOutboxStatusGetbyid(
+    public static postApiDataMailOutboxStatusGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfMailOutboxStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/mail-outbox-status/getbyid',
+            url: '/api/data/mail-outbox-status/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -112,14 +112,14 @@ export class DataMailOutboxStatusService {
      * @returns ApiResponseOfIReadOnlyListOfMailOutboxStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataMailOutboxStatusGetbyids(
+    public static postApiDataMailOutboxStatusGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfMailOutboxStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/mail-outbox-status/getbyids',
+            url: '/api/data/mail-outbox-status/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -135,14 +135,14 @@ export class DataMailOutboxStatusService {
      * @returns ApiResponseOfIReadOnlyListOfMailOutboxStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataMailOutboxStatusGetall(
+    public static postApiDataMailOutboxStatusGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfMailOutboxStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/mail-outbox-status/getall',
+            url: '/api/data/mail-outbox-status/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -158,14 +158,14 @@ export class DataMailOutboxStatusService {
      * @returns ApiResponseOfPagedResultOfMailOutboxStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataMailOutboxStatusGetpaged(
+    public static postApiDataMailOutboxStatusGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfMailOutboxStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/mail-outbox-status/getpaged',
+            url: '/api/data/mail-outbox-status/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -180,13 +180,13 @@ export class DataMailOutboxStatusService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataMailOutboxStatusGetstatistics(
+    public static postApiDataMailOutboxStatusGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/mail-outbox-status/getstatistics',
+            url: '/api/data/mail-outbox-status/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

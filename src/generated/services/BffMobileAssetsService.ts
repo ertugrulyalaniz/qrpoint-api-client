@@ -15,14 +15,14 @@ export class BffMobileAssetsService {
      * @returns ApiResponseOfGetAllMobileAssetsResult OK
      * @throws ApiError
      */
-    public static postApiBffMobileAssetsGetall(
+    public static postApiBffMobileAssetsGetAll(
         xClientId: string,
         xTenantId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfGetAllMobileAssetsResult> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/bff/mobile/assets/getall',
+            url: '/api/bff/mobile/assets/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -42,14 +42,14 @@ export class BffMobileAssetsService {
      * @returns ApiResponseOfGetAllMobileFavoriteAssetsResult OK
      * @throws ApiError
      */
-    public static postApiBffMobileAssetsGetfavorites(
+    public static postApiBffMobileAssetsGetFavorites(
         xClientId: string,
         xTenantId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfGetAllMobileFavoriteAssetsResult> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/bff/mobile/assets/getfavorites',
+            url: '/api/bff/mobile/assets/getFavorites',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

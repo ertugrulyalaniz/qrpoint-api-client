@@ -20,14 +20,14 @@ export class DataMaintenancePlanAccountsService {
      * @returns ApiResponseOfMaintenancePlanAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataMaintenancePlanAccountsGetbyid(
+    public static postApiDataMaintenancePlanAccountsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfMaintenancePlanAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/maintenance-plan-accounts/getbyid',
+            url: '/api/data/maintenance-plan-accounts/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataMaintenancePlanAccountsService {
      * @returns ApiResponseOfIReadOnlyListOfMaintenancePlanAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataMaintenancePlanAccountsGetbyids(
+    public static postApiDataMaintenancePlanAccountsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfMaintenancePlanAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/maintenance-plan-accounts/getbyids',
+            url: '/api/data/maintenance-plan-accounts/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataMaintenancePlanAccountsService {
      * @returns ApiResponseOfIReadOnlyListOfMaintenancePlanAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataMaintenancePlanAccountsGetall(
+    public static postApiDataMaintenancePlanAccountsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfMaintenancePlanAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/maintenance-plan-accounts/getall',
+            url: '/api/data/maintenance-plan-accounts/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataMaintenancePlanAccountsService {
      * @returns ApiResponseOfPagedResultOfMaintenancePlanAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataMaintenancePlanAccountsGetpaged(
+    public static postApiDataMaintenancePlanAccountsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfMaintenancePlanAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/maintenance-plan-accounts/getpaged',
+            url: '/api/data/maintenance-plan-accounts/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -111,13 +111,13 @@ export class DataMaintenancePlanAccountsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataMaintenancePlanAccountsGetstatistics(
+    public static postApiDataMaintenancePlanAccountsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/maintenance-plan-accounts/getstatistics',
+            url: '/api/data/maintenance-plan-accounts/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

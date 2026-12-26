@@ -25,14 +25,14 @@ export class DataPeriodsService {
      * @returns ApiResponseOfPeriodDto OK
      * @throws ApiError
      */
-    public static postApiDataPeriodsDeletedGetbyid(
+    public static postApiDataPeriodsDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPeriodDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/periods/deleted/getbyid',
+            url: '/api/data/periods/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataPeriodsService {
      * @returns ApiResponseOfIReadOnlyListOfPeriodDto OK
      * @throws ApiError
      */
-    public static postApiDataPeriodsDeletedGetall(
+    public static postApiDataPeriodsDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfPeriodDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/periods/deleted/getall',
+            url: '/api/data/periods/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataPeriodsService {
      * @returns ApiResponseOfPagedResultOfPeriodDto OK
      * @throws ApiError
      */
-    public static postApiDataPeriodsDeletedGetpaged(
+    public static postApiDataPeriodsDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfPeriodDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/periods/deleted/getpaged',
+            url: '/api/data/periods/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataPeriodsService {
      * @returns ApiResponseOfPeriodDto OK
      * @throws ApiError
      */
-    public static postApiDataPeriodsGetbyid(
+    public static postApiDataPeriodsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPeriodDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/periods/getbyid',
+            url: '/api/data/periods/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataPeriodsService {
      * @returns ApiResponseOfIReadOnlyListOfPeriodDto OK
      * @throws ApiError
      */
-    public static postApiDataPeriodsGetbyids(
+    public static postApiDataPeriodsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfPeriodDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/periods/getbyids',
+            url: '/api/data/periods/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataPeriodsService {
      * @returns ApiResponseOfIReadOnlyListOfPeriodDto OK
      * @throws ApiError
      */
-    public static postApiDataPeriodsGetall(
+    public static postApiDataPeriodsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfPeriodDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/periods/getall',
+            url: '/api/data/periods/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataPeriodsService {
      * @returns ApiResponseOfPagedResultOfPeriodDto OK
      * @throws ApiError
      */
-    public static postApiDataPeriodsGetpaged(
+    public static postApiDataPeriodsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfPeriodDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/periods/getpaged',
+            url: '/api/data/periods/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataPeriodsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataPeriodsGetstatistics(
+    public static postApiDataPeriodsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/periods/getstatistics',
+            url: '/api/data/periods/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

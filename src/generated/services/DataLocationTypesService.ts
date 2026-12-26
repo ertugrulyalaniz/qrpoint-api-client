@@ -20,14 +20,14 @@ export class DataLocationTypesService {
      * @returns ApiResponseOfLocationTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataLocationTypesDeletedGetbyid(
+    public static postApiDataLocationTypesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfLocationTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/location-types/deleted/getbyid',
+            url: '/api/data/location-types/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataLocationTypesService {
      * @returns ApiResponseOfIReadOnlyListOfLocationTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataLocationTypesDeletedGetall(
+    public static postApiDataLocationTypesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfLocationTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/location-types/deleted/getall',
+            url: '/api/data/location-types/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataLocationTypesService {
      * @returns ApiResponseOfPagedResultOfLocationTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataLocationTypesDeletedGetpaged(
+    public static postApiDataLocationTypesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfLocationTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/location-types/deleted/getpaged',
+            url: '/api/data/location-types/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataLocationTypesService {
      * @returns ApiResponseOfLocationTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataLocationTypesGetbyid(
+    public static postApiDataLocationTypesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfLocationTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/location-types/getbyid',
+            url: '/api/data/location-types/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -112,14 +112,14 @@ export class DataLocationTypesService {
      * @returns ApiResponseOfIReadOnlyListOfLocationTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataLocationTypesGetbyids(
+    public static postApiDataLocationTypesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfLocationTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/location-types/getbyids',
+            url: '/api/data/location-types/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -135,14 +135,14 @@ export class DataLocationTypesService {
      * @returns ApiResponseOfIReadOnlyListOfLocationTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataLocationTypesGetall(
+    public static postApiDataLocationTypesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfLocationTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/location-types/getall',
+            url: '/api/data/location-types/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -158,14 +158,14 @@ export class DataLocationTypesService {
      * @returns ApiResponseOfPagedResultOfLocationTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataLocationTypesGetpaged(
+    public static postApiDataLocationTypesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfLocationTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/location-types/getpaged',
+            url: '/api/data/location-types/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -180,13 +180,13 @@ export class DataLocationTypesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataLocationTypesGetstatistics(
+    public static postApiDataLocationTypesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/location-types/getstatistics',
+            url: '/api/data/location-types/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

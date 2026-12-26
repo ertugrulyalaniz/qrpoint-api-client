@@ -20,14 +20,14 @@ export class DataAttachmentTypesService {
      * @returns ApiResponseOfAttachmentTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAttachmentTypesDeletedGetbyid(
+    public static postApiDataAttachmentTypesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfAttachmentTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/attachment-types/deleted/getbyid',
+            url: '/api/data/attachment-types/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataAttachmentTypesService {
      * @returns ApiResponseOfIReadOnlyListOfAttachmentTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAttachmentTypesDeletedGetall(
+    public static postApiDataAttachmentTypesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAttachmentTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/attachment-types/deleted/getall',
+            url: '/api/data/attachment-types/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataAttachmentTypesService {
      * @returns ApiResponseOfPagedResultOfAttachmentTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAttachmentTypesDeletedGetpaged(
+    public static postApiDataAttachmentTypesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfAttachmentTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/attachment-types/deleted/getpaged',
+            url: '/api/data/attachment-types/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataAttachmentTypesService {
      * @returns ApiResponseOfAttachmentTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAttachmentTypesGetbyid(
+    public static postApiDataAttachmentTypesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfAttachmentTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/attachment-types/getbyid',
+            url: '/api/data/attachment-types/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -112,14 +112,14 @@ export class DataAttachmentTypesService {
      * @returns ApiResponseOfIReadOnlyListOfAttachmentTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAttachmentTypesGetbyids(
+    public static postApiDataAttachmentTypesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAttachmentTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/attachment-types/getbyids',
+            url: '/api/data/attachment-types/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -135,14 +135,14 @@ export class DataAttachmentTypesService {
      * @returns ApiResponseOfIReadOnlyListOfAttachmentTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAttachmentTypesGetall(
+    public static postApiDataAttachmentTypesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAttachmentTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/attachment-types/getall',
+            url: '/api/data/attachment-types/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -158,14 +158,14 @@ export class DataAttachmentTypesService {
      * @returns ApiResponseOfPagedResultOfAttachmentTypeDto OK
      * @throws ApiError
      */
-    public static postApiDataAttachmentTypesGetpaged(
+    public static postApiDataAttachmentTypesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfAttachmentTypeDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/attachment-types/getpaged',
+            url: '/api/data/attachment-types/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -180,13 +180,13 @@ export class DataAttachmentTypesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataAttachmentTypesGetstatistics(
+    public static postApiDataAttachmentTypesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/attachment-types/getstatistics',
+            url: '/api/data/attachment-types/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

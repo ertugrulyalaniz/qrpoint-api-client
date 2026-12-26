@@ -20,14 +20,14 @@ export class DataFaultCategoryRolesService {
      * @returns ApiResponseOfFaultCategoryRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultCategoryRolesGetbyid(
+    public static postApiDataFaultCategoryRolesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfFaultCategoryRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/fault-category-roles/getbyid',
+            url: '/api/data/fault-category-roles/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataFaultCategoryRolesService {
      * @returns ApiResponseOfIReadOnlyListOfFaultCategoryRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultCategoryRolesGetbyids(
+    public static postApiDataFaultCategoryRolesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfFaultCategoryRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/fault-category-roles/getbyids',
+            url: '/api/data/fault-category-roles/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataFaultCategoryRolesService {
      * @returns ApiResponseOfIReadOnlyListOfFaultCategoryRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultCategoryRolesGetall(
+    public static postApiDataFaultCategoryRolesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfFaultCategoryRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/fault-category-roles/getall',
+            url: '/api/data/fault-category-roles/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataFaultCategoryRolesService {
      * @returns ApiResponseOfPagedResultOfFaultCategoryRoleDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultCategoryRolesGetpaged(
+    public static postApiDataFaultCategoryRolesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfFaultCategoryRoleDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/fault-category-roles/getpaged',
+            url: '/api/data/fault-category-roles/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -111,13 +111,13 @@ export class DataFaultCategoryRolesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataFaultCategoryRolesGetstatistics(
+    public static postApiDataFaultCategoryRolesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/fault-category-roles/getstatistics',
+            url: '/api/data/fault-category-roles/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

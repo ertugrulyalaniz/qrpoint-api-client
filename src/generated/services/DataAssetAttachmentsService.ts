@@ -25,14 +25,14 @@ export class DataAssetAttachmentsService {
      * @returns ApiResponseOfAssetAttachmentDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetAttachmentsDeletedGetbyid(
+    public static postApiDataAssetAttachmentsDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfAssetAttachmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-attachments/deleted/getbyid',
+            url: '/api/data/asset-attachments/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataAssetAttachmentsService {
      * @returns ApiResponseOfIReadOnlyListOfAssetAttachmentDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetAttachmentsDeletedGetall(
+    public static postApiDataAssetAttachmentsDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAssetAttachmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-attachments/deleted/getall',
+            url: '/api/data/asset-attachments/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataAssetAttachmentsService {
      * @returns ApiResponseOfPagedResultOfAssetAttachmentDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetAttachmentsDeletedGetpaged(
+    public static postApiDataAssetAttachmentsDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfAssetAttachmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-attachments/deleted/getpaged',
+            url: '/api/data/asset-attachments/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataAssetAttachmentsService {
      * @returns ApiResponseOfAssetAttachmentDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetAttachmentsGetbyid(
+    public static postApiDataAssetAttachmentsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfAssetAttachmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-attachments/getbyid',
+            url: '/api/data/asset-attachments/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataAssetAttachmentsService {
      * @returns ApiResponseOfIReadOnlyListOfAssetAttachmentDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetAttachmentsGetbyids(
+    public static postApiDataAssetAttachmentsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAssetAttachmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-attachments/getbyids',
+            url: '/api/data/asset-attachments/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataAssetAttachmentsService {
      * @returns ApiResponseOfIReadOnlyListOfAssetAttachmentDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetAttachmentsGetall(
+    public static postApiDataAssetAttachmentsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfAssetAttachmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-attachments/getall',
+            url: '/api/data/asset-attachments/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataAssetAttachmentsService {
      * @returns ApiResponseOfPagedResultOfAssetAttachmentDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetAttachmentsGetpaged(
+    public static postApiDataAssetAttachmentsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfAssetAttachmentDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-attachments/getpaged',
+            url: '/api/data/asset-attachments/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataAssetAttachmentsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataAssetAttachmentsGetstatistics(
+    public static postApiDataAssetAttachmentsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/asset-attachments/getstatistics',
+            url: '/api/data/asset-attachments/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

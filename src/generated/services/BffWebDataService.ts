@@ -14,14 +14,14 @@ export class BffWebDataService {
      * @returns ApiResponseOfGetAllMobileDataResult OK
      * @throws ApiError
      */
-    public static postApiBffWebDataGetall(
+    public static postApiBffWebDataGetAll(
         xClientId: string,
         xTenantId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfGetAllMobileDataResult> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/bff/web/data/getall',
+            url: '/api/bff/web/data/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

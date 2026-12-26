@@ -20,14 +20,14 @@ export class DataWorkflowStatesService {
      * @returns ApiResponseOfWorkflowStateDto OK
      * @throws ApiError
      */
-    public static postApiDataWorkflowStatesGetbyid(
+    public static postApiDataWorkflowStatesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfWorkflowStateDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/workflow-states/getbyid',
+            url: '/api/data/workflow-states/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataWorkflowStatesService {
      * @returns ApiResponseOfIReadOnlyListOfWorkflowStateDto OK
      * @throws ApiError
      */
-    public static postApiDataWorkflowStatesGetbyids(
+    public static postApiDataWorkflowStatesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfWorkflowStateDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/workflow-states/getbyids',
+            url: '/api/data/workflow-states/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataWorkflowStatesService {
      * @returns ApiResponseOfIReadOnlyListOfWorkflowStateDto OK
      * @throws ApiError
      */
-    public static postApiDataWorkflowStatesGetall(
+    public static postApiDataWorkflowStatesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfWorkflowStateDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/workflow-states/getall',
+            url: '/api/data/workflow-states/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataWorkflowStatesService {
      * @returns ApiResponseOfPagedResultOfWorkflowStateDto OK
      * @throws ApiError
      */
-    public static postApiDataWorkflowStatesGetpaged(
+    public static postApiDataWorkflowStatesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfWorkflowStateDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/workflow-states/getpaged',
+            url: '/api/data/workflow-states/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -111,13 +111,13 @@ export class DataWorkflowStatesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataWorkflowStatesGetstatistics(
+    public static postApiDataWorkflowStatesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/workflow-states/getstatistics',
+            url: '/api/data/workflow-states/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

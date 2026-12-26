@@ -17,7 +17,7 @@ export class OpsWorkflowService {
      * @returns ApiResponseOfWorkflowIssueStateResult OK
      * @throws ApiError
      */
-    public static postApiOpsWorkflowGetstate(
+    public static postApiOpsWorkflowGetState(
         xClientId: string,
         xTenantId: string,
         requestBody: ApiQueryRequestOfGetWorkflowStateOpsData,
@@ -25,7 +25,7 @@ export class OpsWorkflowService {
     ): CancelablePromise<ApiResponseOfWorkflowIssueStateResult> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/ops/workflow/getstate',
+            url: '/api/ops/workflow/getState',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

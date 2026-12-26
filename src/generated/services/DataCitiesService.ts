@@ -25,14 +25,14 @@ export class DataCitiesService {
      * @returns ApiResponseOfCityDto OK
      * @throws ApiError
      */
-    public static postApiDataCitiesDeletedGetbyid(
+    public static postApiDataCitiesDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfCityDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/cities/deleted/getbyid',
+            url: '/api/data/cities/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -48,14 +48,14 @@ export class DataCitiesService {
      * @returns ApiResponseOfIReadOnlyListOfCityDto OK
      * @throws ApiError
      */
-    public static postApiDataCitiesDeletedGetall(
+    public static postApiDataCitiesDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfCityDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/cities/deleted/getall',
+            url: '/api/data/cities/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -71,14 +71,14 @@ export class DataCitiesService {
      * @returns ApiResponseOfPagedResultOfCityDto OK
      * @throws ApiError
      */
-    public static postApiDataCitiesDeletedGetpaged(
+    public static postApiDataCitiesDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfCityDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/cities/deleted/getpaged',
+            url: '/api/data/cities/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -255,14 +255,14 @@ export class DataCitiesService {
      * @returns ApiResponseOfCityDto OK
      * @throws ApiError
      */
-    public static postApiDataCitiesGetbyid(
+    public static postApiDataCitiesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfCityDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/cities/getbyid',
+            url: '/api/data/cities/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -278,14 +278,14 @@ export class DataCitiesService {
      * @returns ApiResponseOfIReadOnlyListOfCityDto OK
      * @throws ApiError
      */
-    public static postApiDataCitiesGetbyids(
+    public static postApiDataCitiesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfCityDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/cities/getbyids',
+            url: '/api/data/cities/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -301,14 +301,14 @@ export class DataCitiesService {
      * @returns ApiResponseOfIReadOnlyListOfCityDto OK
      * @throws ApiError
      */
-    public static postApiDataCitiesGetall(
+    public static postApiDataCitiesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfCityDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/cities/getall',
+            url: '/api/data/cities/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -324,14 +324,14 @@ export class DataCitiesService {
      * @returns ApiResponseOfPagedResultOfCityDto OK
      * @throws ApiError
      */
-    public static postApiDataCitiesGetpaged(
+    public static postApiDataCitiesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfCityDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/cities/getpaged',
+            url: '/api/data/cities/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -346,13 +346,13 @@ export class DataCitiesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataCitiesGetstatistics(
+    public static postApiDataCitiesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/cities/getstatistics',
+            url: '/api/data/cities/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

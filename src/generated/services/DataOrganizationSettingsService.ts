@@ -140,14 +140,14 @@ export class DataOrganizationSettingsService {
      * @returns ApiResponseOfOrganizationSettingDto OK
      * @throws ApiError
      */
-    public static postApiDataOrganizationSettingsGetbyid(
+    public static postApiDataOrganizationSettingsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfOrganizationSettingDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/organization-settings/getbyid',
+            url: '/api/data/organization-settings/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -163,14 +163,14 @@ export class DataOrganizationSettingsService {
      * @returns ApiResponseOfIReadOnlyListOfOrganizationSettingDto OK
      * @throws ApiError
      */
-    public static postApiDataOrganizationSettingsGetbyids(
+    public static postApiDataOrganizationSettingsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfOrganizationSettingDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/organization-settings/getbyids',
+            url: '/api/data/organization-settings/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -186,14 +186,14 @@ export class DataOrganizationSettingsService {
      * @returns ApiResponseOfIReadOnlyListOfOrganizationSettingDto OK
      * @throws ApiError
      */
-    public static postApiDataOrganizationSettingsGetall(
+    public static postApiDataOrganizationSettingsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfOrganizationSettingDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/organization-settings/getall',
+            url: '/api/data/organization-settings/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -209,14 +209,14 @@ export class DataOrganizationSettingsService {
      * @returns ApiResponseOfPagedResultOfOrganizationSettingDto OK
      * @throws ApiError
      */
-    public static postApiDataOrganizationSettingsGetpaged(
+    public static postApiDataOrganizationSettingsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfOrganizationSettingDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/organization-settings/getpaged',
+            url: '/api/data/organization-settings/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -231,13 +231,13 @@ export class DataOrganizationSettingsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataOrganizationSettingsGetstatistics(
+    public static postApiDataOrganizationSettingsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/organization-settings/getstatistics',
+            url: '/api/data/organization-settings/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

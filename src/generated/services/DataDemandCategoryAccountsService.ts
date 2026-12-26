@@ -140,14 +140,14 @@ export class DataDemandCategoryAccountsService {
      * @returns ApiResponseOfDemandCategoryAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataDemandCategoryAccountsGetbyid(
+    public static postApiDataDemandCategoryAccountsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfDemandCategoryAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demand-category-accounts/getbyid',
+            url: '/api/data/demand-category-accounts/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -163,14 +163,14 @@ export class DataDemandCategoryAccountsService {
      * @returns ApiResponseOfIReadOnlyListOfDemandCategoryAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataDemandCategoryAccountsGetbyids(
+    public static postApiDataDemandCategoryAccountsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfDemandCategoryAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demand-category-accounts/getbyids',
+            url: '/api/data/demand-category-accounts/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -186,14 +186,14 @@ export class DataDemandCategoryAccountsService {
      * @returns ApiResponseOfIReadOnlyListOfDemandCategoryAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataDemandCategoryAccountsGetall(
+    public static postApiDataDemandCategoryAccountsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfDemandCategoryAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demand-category-accounts/getall',
+            url: '/api/data/demand-category-accounts/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -209,14 +209,14 @@ export class DataDemandCategoryAccountsService {
      * @returns ApiResponseOfPagedResultOfDemandCategoryAccountDto OK
      * @throws ApiError
      */
-    public static postApiDataDemandCategoryAccountsGetpaged(
+    public static postApiDataDemandCategoryAccountsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfDemandCategoryAccountDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demand-category-accounts/getpaged',
+            url: '/api/data/demand-category-accounts/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -231,13 +231,13 @@ export class DataDemandCategoryAccountsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataDemandCategoryAccountsGetstatistics(
+    public static postApiDataDemandCategoryAccountsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/demand-category-accounts/getstatistics',
+            url: '/api/data/demand-category-accounts/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

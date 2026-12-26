@@ -20,14 +20,14 @@ export class DataIntervalUnitsService {
      * @returns ApiResponseOfIntervalUnitDto OK
      * @throws ApiError
      */
-    public static postApiDataIntervalUnitsDeletedGetbyid(
+    public static postApiDataIntervalUnitsDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIntervalUnitDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/interval-units/deleted/getbyid',
+            url: '/api/data/interval-units/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataIntervalUnitsService {
      * @returns ApiResponseOfIReadOnlyListOfIntervalUnitDto OK
      * @throws ApiError
      */
-    public static postApiDataIntervalUnitsDeletedGetall(
+    public static postApiDataIntervalUnitsDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIntervalUnitDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/interval-units/deleted/getall',
+            url: '/api/data/interval-units/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataIntervalUnitsService {
      * @returns ApiResponseOfPagedResultOfIntervalUnitDto OK
      * @throws ApiError
      */
-    public static postApiDataIntervalUnitsDeletedGetpaged(
+    public static postApiDataIntervalUnitsDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfIntervalUnitDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/interval-units/deleted/getpaged',
+            url: '/api/data/interval-units/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataIntervalUnitsService {
      * @returns ApiResponseOfIntervalUnitDto OK
      * @throws ApiError
      */
-    public static postApiDataIntervalUnitsGetbyid(
+    public static postApiDataIntervalUnitsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIntervalUnitDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/interval-units/getbyid',
+            url: '/api/data/interval-units/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -112,14 +112,14 @@ export class DataIntervalUnitsService {
      * @returns ApiResponseOfIReadOnlyListOfIntervalUnitDto OK
      * @throws ApiError
      */
-    public static postApiDataIntervalUnitsGetbyids(
+    public static postApiDataIntervalUnitsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIntervalUnitDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/interval-units/getbyids',
+            url: '/api/data/interval-units/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -135,14 +135,14 @@ export class DataIntervalUnitsService {
      * @returns ApiResponseOfIReadOnlyListOfIntervalUnitDto OK
      * @throws ApiError
      */
-    public static postApiDataIntervalUnitsGetall(
+    public static postApiDataIntervalUnitsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIntervalUnitDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/interval-units/getall',
+            url: '/api/data/interval-units/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -158,14 +158,14 @@ export class DataIntervalUnitsService {
      * @returns ApiResponseOfPagedResultOfIntervalUnitDto OK
      * @throws ApiError
      */
-    public static postApiDataIntervalUnitsGetpaged(
+    public static postApiDataIntervalUnitsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfIntervalUnitDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/interval-units/getpaged',
+            url: '/api/data/interval-units/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -180,13 +180,13 @@ export class DataIntervalUnitsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataIntervalUnitsGetstatistics(
+    public static postApiDataIntervalUnitsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/interval-units/getstatistics',
+            url: '/api/data/interval-units/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

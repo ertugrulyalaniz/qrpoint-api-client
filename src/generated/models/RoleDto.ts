@@ -6,6 +6,7 @@ export type RoleDto = {
     roleId?: number | string;
     roleName?: string | null;
     organizationId?: number | string;
+    isAdmin?: boolean;
     isEnabled?: boolean;
     description?: string | null;
 };

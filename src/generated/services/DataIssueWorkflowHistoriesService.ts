@@ -20,14 +20,14 @@ export class DataIssueWorkflowHistoriesService {
      * @returns ApiResponseOfIssueWorkflowHistoryDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueWorkflowHistoriesGetbyid(
+    public static postApiDataIssueWorkflowHistoriesGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIssueWorkflowHistoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-workflow-histories/getbyid',
+            url: '/api/data/issue-workflow-histories/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataIssueWorkflowHistoriesService {
      * @returns ApiResponseOfIReadOnlyListOfIssueWorkflowHistoryDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueWorkflowHistoriesGetbyids(
+    public static postApiDataIssueWorkflowHistoriesGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueWorkflowHistoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-workflow-histories/getbyids',
+            url: '/api/data/issue-workflow-histories/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataIssueWorkflowHistoriesService {
      * @returns ApiResponseOfIReadOnlyListOfIssueWorkflowHistoryDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueWorkflowHistoriesGetall(
+    public static postApiDataIssueWorkflowHistoriesGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfIssueWorkflowHistoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-workflow-histories/getall',
+            url: '/api/data/issue-workflow-histories/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataIssueWorkflowHistoriesService {
      * @returns ApiResponseOfPagedResultOfIssueWorkflowHistoryDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueWorkflowHistoriesGetpaged(
+    public static postApiDataIssueWorkflowHistoriesGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfIssueWorkflowHistoryDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-workflow-histories/getpaged',
+            url: '/api/data/issue-workflow-histories/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -111,13 +111,13 @@ export class DataIssueWorkflowHistoriesService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataIssueWorkflowHistoriesGetstatistics(
+    public static postApiDataIssueWorkflowHistoriesGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/issue-workflow-histories/getstatistics',
+            url: '/api/data/issue-workflow-histories/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

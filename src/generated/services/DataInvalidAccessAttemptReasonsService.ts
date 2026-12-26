@@ -20,14 +20,14 @@ export class DataInvalidAccessAttemptReasonsService {
      * @returns ApiResponseOfInvalidAccessAttemptReasonDto OK
      * @throws ApiError
      */
-    public static postApiDataInvalidAccessAttemptReasonsDeletedGetbyid(
+    public static postApiDataInvalidAccessAttemptReasonsDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfInvalidAccessAttemptReasonDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/invalid-access-attempt-reasons/deleted/getbyid',
+            url: '/api/data/invalid-access-attempt-reasons/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataInvalidAccessAttemptReasonsService {
      * @returns ApiResponseOfIReadOnlyListOfInvalidAccessAttemptReasonDto OK
      * @throws ApiError
      */
-    public static postApiDataInvalidAccessAttemptReasonsDeletedGetall(
+    public static postApiDataInvalidAccessAttemptReasonsDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfInvalidAccessAttemptReasonDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/invalid-access-attempt-reasons/deleted/getall',
+            url: '/api/data/invalid-access-attempt-reasons/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataInvalidAccessAttemptReasonsService {
      * @returns ApiResponseOfPagedResultOfInvalidAccessAttemptReasonDto OK
      * @throws ApiError
      */
-    public static postApiDataInvalidAccessAttemptReasonsDeletedGetpaged(
+    public static postApiDataInvalidAccessAttemptReasonsDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfInvalidAccessAttemptReasonDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/invalid-access-attempt-reasons/deleted/getpaged',
+            url: '/api/data/invalid-access-attempt-reasons/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataInvalidAccessAttemptReasonsService {
      * @returns ApiResponseOfInvalidAccessAttemptReasonDto OK
      * @throws ApiError
      */
-    public static postApiDataInvalidAccessAttemptReasonsGetbyid(
+    public static postApiDataInvalidAccessAttemptReasonsGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfInvalidAccessAttemptReasonDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/invalid-access-attempt-reasons/getbyid',
+            url: '/api/data/invalid-access-attempt-reasons/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -112,14 +112,14 @@ export class DataInvalidAccessAttemptReasonsService {
      * @returns ApiResponseOfIReadOnlyListOfInvalidAccessAttemptReasonDto OK
      * @throws ApiError
      */
-    public static postApiDataInvalidAccessAttemptReasonsGetbyids(
+    public static postApiDataInvalidAccessAttemptReasonsGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfInvalidAccessAttemptReasonDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/invalid-access-attempt-reasons/getbyids',
+            url: '/api/data/invalid-access-attempt-reasons/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -135,14 +135,14 @@ export class DataInvalidAccessAttemptReasonsService {
      * @returns ApiResponseOfIReadOnlyListOfInvalidAccessAttemptReasonDto OK
      * @throws ApiError
      */
-    public static postApiDataInvalidAccessAttemptReasonsGetall(
+    public static postApiDataInvalidAccessAttemptReasonsGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfInvalidAccessAttemptReasonDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/invalid-access-attempt-reasons/getall',
+            url: '/api/data/invalid-access-attempt-reasons/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -158,14 +158,14 @@ export class DataInvalidAccessAttemptReasonsService {
      * @returns ApiResponseOfPagedResultOfInvalidAccessAttemptReasonDto OK
      * @throws ApiError
      */
-    public static postApiDataInvalidAccessAttemptReasonsGetpaged(
+    public static postApiDataInvalidAccessAttemptReasonsGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfInvalidAccessAttemptReasonDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/invalid-access-attempt-reasons/getpaged',
+            url: '/api/data/invalid-access-attempt-reasons/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -180,13 +180,13 @@ export class DataInvalidAccessAttemptReasonsService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataInvalidAccessAttemptReasonsGetstatistics(
+    public static postApiDataInvalidAccessAttemptReasonsGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/invalid-access-attempt-reasons/getstatistics',
+            url: '/api/data/invalid-access-attempt-reasons/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,

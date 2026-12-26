@@ -20,14 +20,14 @@ export class DataItemOrderStatusService {
      * @returns ApiResponseOfItemOrderStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataItemOrderStatusDeletedGetbyid(
+    public static postApiDataItemOrderStatusDeletedGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfItemOrderStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/item-order-status/deleted/getbyid',
+            url: '/api/data/item-order-status/deleted/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -43,14 +43,14 @@ export class DataItemOrderStatusService {
      * @returns ApiResponseOfIReadOnlyListOfItemOrderStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataItemOrderStatusDeletedGetall(
+    public static postApiDataItemOrderStatusDeletedGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemOrderStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/item-order-status/deleted/getall',
+            url: '/api/data/item-order-status/deleted/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -66,14 +66,14 @@ export class DataItemOrderStatusService {
      * @returns ApiResponseOfPagedResultOfItemOrderStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataItemOrderStatusDeletedGetpaged(
+    public static postApiDataItemOrderStatusDeletedGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfItemOrderStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/item-order-status/deleted/getpaged',
+            url: '/api/data/item-order-status/deleted/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -89,14 +89,14 @@ export class DataItemOrderStatusService {
      * @returns ApiResponseOfItemOrderStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataItemOrderStatusGetbyid(
+    public static postApiDataItemOrderStatusGetById(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfItemOrderStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/item-order-status/getbyid',
+            url: '/api/data/item-order-status/getById',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -112,14 +112,14 @@ export class DataItemOrderStatusService {
      * @returns ApiResponseOfIReadOnlyListOfItemOrderStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataItemOrderStatusGetbyids(
+    public static postApiDataItemOrderStatusGetByIds(
         xClientId: string,
         requestBody: ApiQueryRequestOfIdsData,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemOrderStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/item-order-status/getbyids',
+            url: '/api/data/item-order-status/getByIds',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -135,14 +135,14 @@ export class DataItemOrderStatusService {
      * @returns ApiResponseOfIReadOnlyListOfItemOrderStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataItemOrderStatusGetall(
+    public static postApiDataItemOrderStatusGetAll(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfIReadOnlyListOfItemOrderStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/item-order-status/getall',
+            url: '/api/data/item-order-status/getAll',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -158,14 +158,14 @@ export class DataItemOrderStatusService {
      * @returns ApiResponseOfPagedResultOfItemOrderStatusDto OK
      * @throws ApiError
      */
-    public static postApiDataItemOrderStatusGetpaged(
+    public static postApiDataItemOrderStatusGetPaged(
         xClientId: string,
         requestBody: ApiQueryRequestOfEmptyDataAndPagingDataAndListOfFilterItemAndListOfSortItemAndEmptyOptions,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfPagedResultOfItemOrderStatusDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/item-order-status/getpaged',
+            url: '/api/data/item-order-status/getPaged',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
@@ -180,13 +180,13 @@ export class DataItemOrderStatusService {
      * @returns ApiResponseOfEntityStatisticsDto OK
      * @throws ApiError
      */
-    public static postApiDataItemOrderStatusGetstatistics(
+    public static postApiDataItemOrderStatusGetStatistics(
         xClientId: string,
         acceptLanguage?: string,
     ): CancelablePromise<ApiResponseOfEntityStatisticsDto> {
         return __request(OpenAPI, {
             method: 'POST',
-            url: '/api/data/item-order-status/getstatistics',
+            url: '/api/data/item-order-status/getStatistics',
             headers: {
                 'accept-language': acceptLanguage,
                 'x-client-id': xClientId,
