@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [4.0.0](https://github.com/ertugrulyalaniz/qrpoint-api-client/compare/v3.0.0...v4.0.0) (2026-12-26)
+
+
+### ⚠ BREAKING CHANGES
+
+* **api:** 889 endpoint(s) and 0 model(s) were removed from the backend spec.
+
+### Features
+
+* **api:** sync client with backend (+900 endpoint, -889 endpoint, +10 model) ([25ad0ac](https://github.com/ertugrulyalaniz/qrpoint-api-client/commit/25ad0ace11bfb3646ef83f54e91e38239a38a090))
+
 ## [3.0.0](https://github.com/ertugrulyalaniz/qrpoint-api-client/compare/v2.2.2...v3.0.0) (2026-12-10)
 
 
